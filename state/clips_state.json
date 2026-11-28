@@ -27,7 +27,8 @@
     "Me the night before GTA 6 drops: / Zero sleep. Fully showered. Console on. / PC players: we are so back... in 2027.",
     "Jason: I had a plan for this / Lucia, already off-script: / Jason helping her anyway",
     "Vice City really said come lose yourself here / No mission. No timer. Just this drive. / This is not a game. This is a whole life.",
-    "Rumor: there is a whole region Rockstar never show / Every trailer cuts north of Grassrivers. Every sin / Theory: they saved an entire area for post-launch"
+    "Rumor: there is a whole region Rockstar never show / Every trailer cuts north of Grassrivers. Every sin / Theory: they saved an entire area for post-launch",
+    "Me the night GTA 6 finally drops: / Fully charged. Snacks stacked. Phone off. / PC players: congrats on your 2027 release"
   ],
   "posted": [
     {
@@ -332,6 +333,24 @@
         "Photos: Grassrivers",
         "An Extended Look (gameplay)"
       ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-11-28",
+      "hook": "Me the night GTA 6 finally drops:",
+      "title": "Nobody is touching me until the credits roll \n#GTA6 #GTA6Hype #GTA6Memes #Lucia #PCMasterRace #gta6edit #gtavi #rockstar",
+      "style": {
+        "hook_text": "sentence",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Launch Trailer",
+        "Photos: Jason and Lucia",
+        "Photos: Jason Duval"
+      ]
     }
   ],
   "scout_seen": {
@@ -393,7 +412,12 @@
     "6711aef7-f017-4b92-a02b-2dad1e211ea9": "2026-11-27",
     "98afe516-3a9d-405d-a76a-67375d3120a7": "2026-11-27",
     "3b30ef83-f6ec-4d93-b734-b4f90fb703a4": "2026-11-27",
-    "b2c1b695-bbba-4267-9d19-79385f637ae4": "2026-11-27"
+    "b2c1b695-bbba-4267-9d19-79385f637ae4": "2026-11-27",
+    "2f4e4a26-0643-449f-80da-db22d0755d21": "2026-11-28",
+    "319cc15a-bf2d-477f-bb04-c64a243aa681": "2026-11-28",
+    "73994536-d25c-4577-b351-ddfee2e18586": "2026-11-28",
+    "cdf6dc09-a0ba-4fe8-8c6d-114773714557": "2026-11-28",
+    "c086ab13-a4d6-496e-aec3-309ec6cd4817": "2026-11-28"
   },
   "candidates": {},
   "pending": {
@@ -429,6 +453,7 @@
     "clipup": "2026-11-26"
   },
   "retired": [
-    "tjr"
+    "tjr",
+    "clipup"
   ]
 }
