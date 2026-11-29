@@ -28,7 +28,8 @@
     "Jason: I had a plan for this / Lucia, already off-script: / Jason helping her anyway",
     "Vice City really said come lose yourself here / No mission. No timer. Just this drive. / This is not a game. This is a whole life.",
     "Rumor: there is a whole region Rockstar never show / Every trailer cuts north of Grassrivers. Every sin / Theory: they saved an entire area for post-launch",
-    "Me the night GTA 6 finally drops: / Fully charged. Snacks stacked. Phone off. / PC players: congrats on your 2027 release"
+    "Me the night GTA 6 finally drops: / Fully charged. Snacks stacked. Phone off. / PC players: congrats on your 2027 release",
+    "Lucia said she just wants one quiet day / Jason: totally. absolutely. for sure. / Jason, already bribing a cop 4 minutes later"
   ],
   "posted": [
     {
@@ -351,6 +352,24 @@
         "Photos: Jason and Lucia",
         "Photos: Jason Duval"
       ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-11-29",
+      "hook": "Lucia said she just wants one quiet day",
+      "title": "He really thought she believed him  #GTA6 #JasonAndLucia #GTA6Memes #Lucia #Jason #gta6edit #gtavi #rockstargames",
+      "style": {
+        "hook_text": "sentence",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Photos: Jason and Lucia",
+        "Clip: Jason Duval Video Clip",
+        "An Extended Look (gameplay)"
+      ]
     }
   ],
   "scout_seen": {
@@ -417,9 +436,39 @@
     "319cc15a-bf2d-477f-bb04-c64a243aa681": "2026-11-28",
     "73994536-d25c-4577-b351-ddfee2e18586": "2026-11-28",
     "cdf6dc09-a0ba-4fe8-8c6d-114773714557": "2026-11-28",
-    "c086ab13-a4d6-496e-aec3-309ec6cd4817": "2026-11-28"
+    "c086ab13-a4d6-496e-aec3-309ec6cd4817": "2026-11-28",
+    "ec9a0d02-4ff0-4d0d-a85f-9b5bcf699388": "2026-11-29"
   },
-  "candidates": {},
+  "candidates": {
+    "6db072": {
+      "slug": "gta_6_x_foltyn",
+      "config": {
+        "name": "GTA 6 x Foltyn",
+        "enabled": true,
+        "kick_channel": "foltyn",
+        "language": "en",
+        "needs_approval": false,
+        "rules": "Clip Foltyn playing GTA 6 from his Kick stream (kick.com/foltyn). Clips must be 20–55 seconds, vertical/9:16 format with subtitles burned in. Focus on hype moments: funny reactions, wild in-game events, big plays, or standout commentary. Must-nots: no dead air, no long loading screens, no political/controversial talk, no gambling content. Keep energy high — hook in the first 2 seconds. Add subtitles for every spoken word. Required hashtags in title/description: #Foltyn #GTA6 #Shorts.",
+        "title_suffix": " #Foltyn #GTA6 #Shorts",
+        "description": "Clip from Foltyn's Kick stream: https://kick.com/foltyn\n\n#Foltyn #GTA6 #Shorts",
+        "tags": [
+          "Foltyn",
+          "GTA6",
+          "Shorts"
+        ],
+        "content_rewards_id": "ec9a0d02-4ff0-4d0d-a85f-9b5bcf699388",
+        "platforms": [
+          "tiktok",
+          "youtube"
+        ],
+        "rate": 1.5,
+        "youtube_query": "GTA 6 x Foltyn",
+        "notes": "Clip Foltyn Playing GTA 6 "
+      },
+      "token": "y8uNqlFdxJ5hpm29",
+      "created": "2026-11-29"
+    }
+  },
   "pending": {
     "a15e9e": {
       "token": "R_Lx3fbQigqrFxnL",
