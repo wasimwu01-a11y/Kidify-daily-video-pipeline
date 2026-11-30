@@ -29,7 +29,8 @@
     "Vice City really said come lose yourself here / No mission. No timer. Just this drive. / This is not a game. This is a whole life.",
     "Rumor: there is a whole region Rockstar never show / Every trailer cuts north of Grassrivers. Every sin / Theory: they saved an entire area for post-launch",
     "Me the night GTA 6 finally drops: / Fully charged. Snacks stacked. Phone off. / PC players: congrats on your 2027 release",
-    "Lucia said she just wants one quiet day / Jason: totally. absolutely. for sure. / Jason, already bribing a cop 4 minutes later"
+    "Lucia said she just wants one quiet day / Jason: totally. absolutely. for sure. / Jason, already bribing a cop 4 minutes later",
+    "waited 13 years for this / waited 13 years for this / waited 13 years for this"
   ],
   "posted": [
     {
@@ -385,6 +386,24 @@
         "framing": "big_center"
       },
       "length_s": 20
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-11-30",
+      "hook": "waited 13 years for this",
+      "title": "13 years and Vice City still hit different \n#GTA6 #ViceCity #GTA6Trailer #Rockstar #GTA6Lucia #gta6edit #gtavi #rockstar",
+      "style": {
+        "hook_text": "sentence",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Clip: Official Cover Art Landscape",
+        "Photos: Vice City",
+        "Launch Trailer"
+      ]
     }
   ],
   "scout_seen": {
@@ -452,7 +471,11 @@
     "73994536-d25c-4577-b351-ddfee2e18586": "2026-11-28",
     "cdf6dc09-a0ba-4fe8-8c6d-114773714557": "2026-11-28",
     "c086ab13-a4d6-496e-aec3-309ec6cd4817": "2026-11-28",
-    "ec9a0d02-4ff0-4d0d-a85f-9b5bcf699388": "2026-11-29"
+    "ec9a0d02-4ff0-4d0d-a85f-9b5bcf699388": "2026-11-29",
+    "23d30ca1-adc7-497c-b1c0-403bb80ed1a7": "2026-11-30",
+    "0e995c79-ed2a-42dc-9fa2-a3046c98cd2e": "2026-11-30",
+    "8bcf5cc0-7876-41c5-9bdf-8d86b4792b4a": "2026-11-30",
+    "27181a8d-4df7-4d41-a4ec-1e98ac7efa39": "2026-11-30"
   },
   "candidates": {
     "6db072": {

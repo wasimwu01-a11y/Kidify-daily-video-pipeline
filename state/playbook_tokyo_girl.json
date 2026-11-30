@@ -1,24 +1,24 @@
 {
-  "updated": "2026-11-27",
-  "summary": "Every clip above 350K locks a single sentence of on-screen text for the full duration — the text is the punchline, not a label for the footage. The top two (2.9M and 784K) both frame Lucia as a chaotic-but-lovable protagonist using soft Gen-Z internet language plus 1-2 crying/shocked emojis. Rank 4 (355K) confirms platform-envy and community-relatable memes convert strongly even after launch. Rank 6 (342K) proves a visual-showcase angle ('how I dress Lucia') with a slow outfit reveal across 3 shots hits almost as hard — the text stays static and minimal, letting the visuals do the escalation. The consistent separating factor between top and bottom performers is bright, well-lit footage with white sentence-case text readable from frame one; dark shots and fragmented multi-beat text consiste",
+  "updated": "2026-11-30",
+  "summary": "Every clip above 350K in this campaign pins one sentence of on-screen text for the full 12 seconds — the text IS the joke, never a caption for the footage. The two highest performers (793K: 'I almost killed Lucia ✌️😭' and the Jason/Lucia date clip at 418K) both use a first-person or character-voice confessional in soft Gen-Z internet language plus 1-2 crying/shocked emojis, with bright or warm-toned footage that keeps white sentence-case text legible from frame one. The trending YouTube Shorts confirm the emotional pillars driving the entire GTA 6 space right now are: nostalgia/era-ending sentiment, Jason-and-Lucia couple energy, and 'this cannot be a real game' visual awe — all three map directly onto our campaign's themes. The single clearest separator between top and bottom performers i",
   "moments_to_pick": [
-    "Lucia doing something weirdly human or adorably chaotic in an idle or ambient animation — the smaller and more specific the detail, the stronger the 'wdym she really does this' reaction",
-    "Jason accidentally endangering or over-protecting Lucia — the tension between his loyalty and the game's chaos is the proven emotional hook at 784K",
-    "First-person player confessional about something funny, embarrassing, or emotional the player did to/with Lucia or Jason in one sentence ('I almost killed Lucia' format, proven at 784K)",
-    "Visual showcase: 3 shots of the same subject escalating — outfit changes, location beauty, or a detail that gets closer/more impressive each shot (proven at 342K with Lucia outfits)",
-    "Platform-envy or community-relatable jealousy meme — PC players waiting, people at work, anyone who can't play yet; universally self-insertable and proven at 355K",
-    "A single GTA 6 environment or animation detail shown across 3 bright daytime shots that escalates the 'this cannot be a video game' reaction"
+    "First-person player confessional about something accidental or emotional done to Lucia or Jason — one sentence, specific and self-deprecating ('I almost killed Lucia' template, proven at 793K)",
+    "Lucia or Jason doing something weirdly human in an ambient/idle animation — the smaller and more specific the detail, the stronger the 'she really does this' parasocial reaction",
+    "Jason-and-Lucia couple meme framed as Lucia talking TO Jason — character-voice format ('jason please cant we just have a normal date' proven at 418K), one sentence held the whole clip",
+    "Visual showcase: 3 shots of the same Vice City environment escalating in closeness or drama — wide → mid → tight, with one static hook sentence riding all 3 beats ('this city is not real 😭🌴')",
+    "Platform-envy or relatable player-state meme — anyone who can't play, is afraid to do a mission, or accidentally griefed their own game; universally self-insertable",
+    "Era/nostalgia beat: a moment that makes GTA veterans feel the weight of 13 years — trending hard at 28M+ on YouTube and not yet used in our campaign"
   ],
   "hook_examples": [
-    "Lucia really said 'not today' and walked away ✌️😭",
-    "I did not mean to do that to her I am so sorry 😭🫣",
-    "She just got out and she's already running the city 😭🌴",
-    "The way Jason looks at her is genuinely sending me 😭",
-    "POV: me dressing Lucia like she's going somewhere nice 😭👗",
-    "GTA 6 graphics are actually an attack on my mental health 😭🌴"
+    "I actually cried dropping her off there 😭✌️",
+    "Lucia said not today and I respected it 😭🌴",
+    "Jason stop getting us both killed please 😭🙏",
+    "I will never do that mission again ever 😭✌️",
+    "She looked at me like that and I froze 😭",
+    "Vice City really said here's your life now 😭🌴"
   ],
-  "title_formula": "Lead with the specific Lucia/Jason moment or player reaction in plain spoken language + one concrete detail (her name, an action, a location) + 1-2 emojis, under 60 characters. Pattern: '[What she/he/I did] [specific detail] [emoji]'. Examples: 'Lucia Really Walked Out Like That 😭✌️' or 'I Nearly Lo",
-  "caption_formula": "One short sentence (under 12 words) that reframes the on-screen joke with a slight new angle or extra emotional beat — never copy the hook text word for word. Line break. '🎵 Tokyo Girl — Passive' (required song credit, always present). Line break. Hashtag block. Total under 150 characters excluding ",
+  "title_formula": "Lead with the specific player reaction or character moment in plain spoken language + one concrete name or location detail + 1-2 emojis, under 60 characters. Pattern: '[What I/she/he did] [specific detail] [emoji]'. Never start with 'GTA 6' — lead with the human/emotional beat. Examples: 'I Actually",
+  "caption_formula": "One short sentence under 12 words that adds a slight emotional or comedic twist on the hook — never copy the on-screen text word for word. Line break. '🎵 Tokyo Girl — Passive' (required every post, no exceptions). Line break. Hashtag block. Total under 150 characters excluding hashtags. Example: 'Sh",
   "hashtags": [
     "#gta6",
     "#gta6edit",
@@ -39,13 +39,13 @@
     "framing": "blur_fill"
   },
   "avoid": [
-    "Dark, low-contrast, or night-interior shots where white sentence text becomes unreadable — the single biggest performance killer visible across all ranked clips",
-    "Splitting the punchline across 3 separate text beats on the main clip — the 2.9M and 784K clips both hold ONE sentence the full clip; fragmented jokes lose the laugh before it lands",
-    "Any launch-date or countdown framing — the game is live and that reads as outdated immediately",
-    "Overly niche scenarios fewer than 60% of GTA fans can self-insert into (hyper-specific build choices, regional references, in-game UI screenshots without context)",
-    "Putting song credit or 'Tokyo Girl' anywhere in the on-screen text overlay — caption only per campaign rules",
-    "Any audio other than Tokyo Girl added in TikTok/IG — no voiceover, no dialogue, no game audio"
+    "Dark, low-contrast, or night-interior shots — white sentence text becomes unreadable and this is the single biggest performance killer visible across all ranked clips",
+    "Splitting the punchline across 3 separate text beats — both 793K and 418K hold ONE sentence the entire clip; fragmented jokes lose the laugh before it lands",
+    "Putting song credit or 'Tokyo Girl' anywhere in the on-screen text overlay — caption only, per campaign rules",
+    "Any audio other than Tokyo Girl added in TikTok/IG — no voiceover, no dialogue, no game audio",
+    "Generic hype text like 'GTA 6 is insane' or 'this game is crazy' with no specific detail — specificity ('I almost killed Lucia') is what separates 793K from 50K",
+    "Launch-date or release-countdown framing — reads as outdated immediately"
   ],
-  "experiment": "On exactly ONE clip this cycle, test the visual-showcase escalation format proven at 342K: Beat 1 (0–4s) wide establishing shot with the static hook sentence already visible, e.g. 'Vice City actually looks like this at golden hour 😭🌴'; Beat 2 (4–8s) a tighter mid shot of the same scene or subject, s",
-  "our_results_note": "No posts live yet — zero data of our own. All weighting is from campaign peers. The static single-sentence joke formula is proven at 342K–2.9M in this exact campaign and must be the default for every clip until we have our own numbers. The visual-showcase format (rank 6, 342K) is underused relative "
+  "experiment": "On exactly one clip this cycle, test the nostalgia/era angle that is dominating YouTube at 28M+ but has zero entries in our campaign yet: Beat 1 — a wide Vice City skyline shot with static text 'waited 13 years for this 😭✌️'; Beat 2 — mid shot of Lucia or Jason in a recognisable Vice City landmark; ",
+  "our_results_note": "No posts live yet — zero data of our own. All weighting is from campaign peers (793K and 418K on Instagram) and trending YouTube Shorts. The static single-sentence confessional format is proven at 418K–793K in this exact campaign and must be the default for every clip until we have our own numbers t"
 }
