@@ -32,7 +32,8 @@
     "Lucia said she just wants one quiet day / Jason: totally. absolutely. for sure. / Jason, already bribing a cop 4 minutes later",
     "waited 13 years for this / waited 13 years for this / waited 13 years for this",
     "Rumor: Trailer 2 cuts north every time / Theory: Grassrivers is NOT the full map / Rockstar really said trust the process",
-    "What Jason planned for launch night: / What actually happened: / Me too Jason. Me too."
+    "What Jason planned for launch night: / What actually happened: / Me too Jason. Me too.",
+    "What Jason planned: a quiet beach day / What Lucia planned: one small armed robbery / They both showed up. It went fine."
   ],
   "posted": [
     {
@@ -442,25 +443,43 @@
         "Clip: Jason Duval Video Clip",
         "Photos: Jason Duval"
       ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-04",
+      "hook": "What Jason planned: a quiet beach day",
+      "title": "She really did say beach day too. Different beach.\n\n#GTA6 #Jason #Lucia #GTA6Meme #JasonAndLucia #gta6edit #gtavi #rocks",
+      "style": {
+        "hook_text": "sentence",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Photos: Jason and Lucia",
+        "Clip: Lucia Caminos Video Clip",
+        "Clip: Jason Duval Video Clip"
+      ]
     }
   ],
   "scout_seen": {
     "65724060-69de-4dc7-a523-4843b7358871": "2026-11-19",
     "b8cf722b-8dd2-444b-b3cc-b1a7d23104ba": "2026-11-19",
     "b5ff48d7-ec63-443a-b767-3a430a6f71f4": "2026-11-19",
-    "188c3e39-7850-4896-94df-e7a5be0cfec3": "2026-11-19",
+    "188c3e39-7850-4896-94df-e7a5be0cfec3": "2026-12-04",
     "373e9c40-dfc5-4a6d-bab8-6c2f96dda100": "2026-11-19",
     "200ea21b-be80-4db8-b552-8e32b148604e": "2026-11-19",
-    "c0c37381-e244-4643-98bd-edbff4bc1465": "2026-11-19",
+    "c0c37381-e244-4643-98bd-edbff4bc1465": "2026-12-04",
     "e4a9465f-d415-4e30-bf53-e46014958bc6": "2026-11-19",
-    "86842687-ba2b-4638-a024-995dcf3d25a3": "2026-11-19",
-    "7e5c4c7a-1d93-49bb-8214-ca3a4ba60c62": "2026-11-19",
+    "86842687-ba2b-4638-a024-995dcf3d25a3": "2026-12-04",
+    "7e5c4c7a-1d93-49bb-8214-ca3a4ba60c62": "2026-12-04",
     "7b094e71-4021-4c56-95ad-e1c0c3cd7f1a": "2026-11-19",
     "705f6e21-38af-408c-9e55-c77e4611bf09": "2026-11-19",
     "c49840ae-ca22-4745-8a42-b675847e0355": "2026-11-19",
     "2eaa14fb-6927-4136-897e-b096e0d907d6": "2026-11-19",
-    "5f6b6ac5-9878-4ad6-b90f-c2f2a3392e91": "2026-11-19",
-    "60e19a6d-066c-4090-8728-02eb6bd789ef": "2026-11-19",
+    "5f6b6ac5-9878-4ad6-b90f-c2f2a3392e91": "2026-12-04",
+    "60e19a6d-066c-4090-8728-02eb6bd789ef": "2026-12-04",
     "91e82bdd-2106-4283-a927-edac2c6dfe26": "2026-11-19",
     "e815a623-badd-4516-906c-b6cfce227ff9": "2026-11-19",
     "2ade1fa0-ef91-40c6-af02-6ec52d2f5685": "2026-11-19",
@@ -522,7 +541,13 @@
     "cd7530ed-5e39-4d58-b418-75a8206ba4ae": "2026-12-03",
     "7821f424-598e-434c-9f65-ea753a3dd4eb": "2026-12-03",
     "a616b884-3d98-45ba-9170-bb3010f32250": "2026-12-03",
-    "570a4648-547f-4677-9991-c7a2a4084692": "2026-12-03"
+    "570a4648-547f-4677-9991-c7a2a4084692": "2026-12-03",
+    "7bdb9bf1-9f74-4a55-a055-6bece03eadf5": "2026-12-04",
+    "bd77fe6f-c132-42c8-bbf3-a6a1cda7e202": "2026-12-04",
+    "a2730f07-3202-4e24-8b92-9d7a34e29383": "2026-12-04",
+    "7ff163d1-4dc2-4a35-817a-32da1e0bb1ab": "2026-12-04",
+    "0c325871-d6b5-48e5-a19b-1f8f75a4839c": "2026-12-04",
+    "c0667886-bde2-450f-9225-f2de9926148d": "2026-12-04"
   },
   "candidates": {
     "6db072": {
@@ -552,6 +577,35 @@
       },
       "token": "y8uNqlFdxJ5hpm29",
       "created": "2026-11-29"
+    },
+    "c58c97": {
+      "slug": "tjr_trading_clips",
+      "config": {
+        "name": "TJR Trading Clips",
+        "enabled": true,
+        "kick_channel": "tjr",
+        "language": "en",
+        "needs_approval": false,
+        "rules": "Clip TJR's Kick stream VODs (kick.com/tjr) into 20–55 second vertical videos. Focus on high-energy trading moments: big wins, big losses, emotional reactions, market predictions, and motivational rants. Add bold, readable subtitles throughout. Do NOT clip anything that could be construed as financial advice presented as fact — keep it entertainment-focused. Do NOT use copyrighted background music. Keep the hook in the first 2 seconds. Must credit TJR in title/description.",
+        "title_suffix": " #TJR #TJRTrades #Shorts",
+        "description": "Clip from TJR's Kick stream: https://kick.com/tjr\n\n#TJR #TJRTrades #Shorts",
+        "tags": [
+          "TJR",
+          "TJRTrades",
+          "Shorts"
+        ],
+        "content_rewards_id": "a2730f07-3202-4e24-8b92-9d7a34e29383",
+        "platforms": [
+          "instagram",
+          "tiktok",
+          "youtube"
+        ],
+        "rate": 0.65,
+        "youtube_query": "TJR Trading Clips",
+        "notes": "Get paid to clip TJR's content. ➡️\n\nYoutube: https://www.youtube.com/@TJRTrades & https://www.youtube.com/@TRichesTrades\nKick: https://kick.com/tjr\nInstagram: https://www.instagram.com/tjr/?hl=en\nTiktok: https://www.tiktok.com/@tylerjrichez?_r=1&_t=ZP-9BsNXZqNVyo"
+      },
+      "token": "1YTw4j0NAm7R7E0c",
+      "created": "2026-12-04"
     }
   },
   "pending": {},
