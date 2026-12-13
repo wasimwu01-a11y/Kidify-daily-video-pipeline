@@ -189,7 +189,8 @@ def run(cmd: list[str], **kw):
     if result.returncode != 0:
         print("COMMAND FAILED:", " ".join(cmd[:6]), "...")
         print(result.stderr[-3000:])
-        raise RuntimeError(f"{cmd[0]} exited with {result.returncode}")
+        tail = (result.stderr or result.stdout or "").strip().splitlines()[-3:]
+        raise RuntimeError(f"{cmd[0]} exited with {result.returncode}: {' | '.join(tail)[-600:]}")
     return result
 
 

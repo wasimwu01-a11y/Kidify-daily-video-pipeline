@@ -112,6 +112,30 @@ def page_text(url: str, limit: int = 3500) -> str:
 
 # ---------------- retirement ----------------
 
+def unretire_open(state: dict, by_id: dict) -> list[str]:
+    """Self-heal: switch campaigns back on if they were retired but still have budget."""
+    revived = []
+    camps = all_campaigns(state)
+    for slug in list(state.get("retired", [])):
+        cid = camps.get(slug, {}).get("content_rewards_id") or RESEARCH.get(slug, {}).get("content_rewards_id")
+        if not cid or slug == "bichou":
+            continue
+        if state.get("used_up", {}).get(slug):  # fixed-footage campaigns retired for running out of moments
+            continue
+        info = by_id.get(cid)
+        try:
+            status = ({"progress": info.get("progressPercentage"), "left": info.get("availableBudgetRaw"),
+                       "ended": False} if info else campaign_status(cid))
+        except Exception as e:
+            print(f"[{slug}] re-check failed: {e}")
+            continue
+        if (status["progress"] is not None and status["progress"] < RETIRE_AT - 5 and not status["ended"]
+                and (status["left"] is None or status["left"] >= MIN_LEFT * 2)):
+            state["retired"].remove(slug)
+            revived.append(f"{camps.get(slug, {}).get('name', slug)} ({status['progress']}% used)")
+    return revived
+
+
 def retire_finished(state: dict, by_id: dict) -> list[str]:
     retired = []
     camps = all_campaigns(state)
@@ -229,6 +253,12 @@ def main():
     by_id = {c["id"]: c for c in campaigns}
     print(f"Discover: {len(by_id)} campaigns")
 
+    revived = unretire_open(state, by_id)
+    if revived:
+        save_state(state)
+        send_email("[Scout] Campaign(s) switched back on",
+                   "These were marked as finished but still have budget, so the agent is using them again:\n- "
+                   + "\n- ".join(revived))
     retired = retire_finished(state, by_id)
     if retired:
         save_state(state)

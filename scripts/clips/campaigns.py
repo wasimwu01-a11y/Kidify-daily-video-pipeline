@@ -79,6 +79,48 @@ Mandatory rules:
 - "hook" and "youtube_title" in English; make clear it's GTA 6.""",
     },
 
+    # ---------------- IShowSpeed x Expedia (Reach) ----------------
+    "expedia": {
+        "name": "IShowSpeed x Expedia",
+        "enabled": True,
+        "content_rewards_id": "afeca1a0-f44c-46ad-8194-09d62b56589e",
+        "platforms": ["instagram", "tiktok", "youtube"],
+        "rate": 1.00,                 # paid from 10,000 views
+        # ONLY this footage is allowed: Speed's 6 Nov stream from 2:46:29 to the end
+        "source": "youtube_fixed",
+        "youtube_url": "https://www.youtube.com/watch?v=Kyv61l2vF6M",
+        "source_start": 10589,
+        "source_end": None,
+        # if YouTube blocks GitHub: put the video in Google Drive and save the link as the
+        # repo variable EXPEDIA_SOURCE_URL (+ EXPEDIA_SOURCE_URL_START = seconds if it's the full stream)
+        "manual_source_env": "EXPEDIA_SOURCE_URL",
+        "language": "en",
+        "clips_per_day": 1,
+        "min_clip": 20.0,
+        "max_clip": 55.0,
+        "needs_approval": False,
+        "no_currency_symbols": False,
+        "skip_title": r"",
+        "prefer_title": r"",
+        "must_mention": "Expedia",
+        "title_suffix": " #IShowSpeed #Expedia #Shorts",
+        "description": "IShowSpeed x Expedia travel segment\n\n#IShowSpeed #Expedia #travel #shorts",
+        "tags": ["IShowSpeed", "Expedia", "Speed", "travel"],
+        "rules": """You are an editor for the IShowSpeed x Expedia clipping campaign.
+Mandatory rules:
+- Only moments from Speed's EXPEDIA segment. Expedia must be a MAJOR focus:
+  Expedia being mentioned, Speed and Expedia surprising fans with trips,
+  helping fans pursue their travel dreams, big reactions to destinations.
+- The hook or the YouTube title MUST mention "Expedia".
+- The DESTINATION must be stated ACCURATELY in the hook or title. Only name a
+  destination if it is clearly said in the transcript; if unsure, pick a
+  different moment. Never guess.
+- Never portray IShowSpeed or Expedia negatively. No hate farming, no false
+  narratives, no misleading hooks.
+- No logos other than Expedia's. English only, US-friendly wording.
+- English subtitles, clean and correctly spelled.""",
+    },
+
     # ---------------- TJR $100,000 (Reach) ----------------
     # (the old $50K campaign, "tjr", ended - this is the new one, so it has a new key)
     "tjr100": {
@@ -88,6 +130,8 @@ Mandatory rules:
         "platforms": ["instagram", "tiktok", "youtube"],
         "rate": 0.50,
         "kick_channel": "tjr",
+        # backup when TJR hasn't streamed on Kick: his YouTube channels (allowed by the rules)
+        "youtube_channels": ["https://www.youtube.com/@TJRTrades", "https://www.youtube.com/@TRichesTrades"],
         "language": "en",
         "clips_per_day": 1,
         "min_clip": 20.0,
@@ -98,7 +142,7 @@ Mandatory rules:
         "skip_title": r"casino|slot|gambl|roobet|stake\b",
         "prefer_title": r"",
         "title_suffix": " #TJR #Shorts",
-        "description": "Clip from TJR's Kick stream: https://kick.com/tjr\n\n#TJR #trading #daytrading #stocks #shorts",
+        "description": "Clips of TJR (kick.com/tjr | youtube.com/@TJRTrades)\n\n#TJR #trading #daytrading #stocks #shorts",
         "tags": ["TJR", "TJR Trades", "trading", "day trading", "stocks"],
         "rules": """You are an editor for the TJR (day trader / streamer) clipping campaign.
 Mandatory rules:
@@ -143,6 +187,12 @@ RESEARCH = {
         "youtube_query": "GTA 6 gameplay funny moments",
         "language": "en",
         "notes": "GTA 6 streamer gameplay clips (Kick) with the ClipUp logo overlaid for the whole clip.",
+    },
+    "expedia": {
+        "content_rewards_id": "afeca1a0-f44c-46ad-8194-09d62b56589e",
+        "youtube_query": "IShowSpeed Expedia",
+        "language": "en",
+        "notes": "Clips from IShowSpeed's Expedia travel segment (one fixed stream).",
     },
     "bichou": {
         "content_rewards_id": "ceff4682-947e-40c9-b7df-81a806c89943",

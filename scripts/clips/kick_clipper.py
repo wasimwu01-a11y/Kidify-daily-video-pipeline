@@ -40,6 +40,7 @@ MAX_ANALYSE_SECONDS = int(os.environ.get("MAX_ANALYSE_SECONDS", str(4 * 3600)))
 N_CANDIDATES = 12
 WINDOW_BEFORE, WINDOW_AFTER = 50, 30
 SR = 16000
+CACHE_DIR = os.environ.get("SOURCE_CACHE_DIR", "source_cache")  # big source files (not emailed/stored)
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/130.0 Safari/537.36")
 
@@ -72,6 +73,7 @@ def list_vods(channel: str) -> list[dict]:
             "source": item.get("source") or video.get("source"),
             "url": f"https://kick.com/{channel}/videos/{uuid}",
             "channel": channel,
+            "kind": "kick",
         })
     return vods
 
@@ -107,7 +109,59 @@ def vod_from_url(url: str) -> dict:
             "duration_s": 0, "source": data["source"], "url": url}
 
 
+# ---------------- YouTube / manual sources ----------------
+
+def yt_dlp(args: list[str], timeout: int = 2400):
+    return run(["yt-dlp", "--no-progress", "--no-warnings", "--retries", "3", *args], timeout=timeout)
+
+
+def youtube_latest(channel_url: str, n: int = 6) -> list[dict]:
+    """Newest long videos/streams on a YouTube channel (Shorts skipped)."""
+    out = []
+    for tab in ("videos", "streams"):
+        try:
+            r = yt_dlp(["--flat-playlist", "-J", "--playlist-end", str(n), f"{channel_url.rstrip('/')}/{tab}"], 180)
+            for e in json.loads(r.stdout).get("entries") or []:
+                dur = e.get("duration") or 0
+                if e.get("id") and 6 * 60 <= dur <= 6 * 3600:
+                    out.append({"kind": "youtube", "uuid": f"yt:{e['id']}", "title": e.get("title") or "",
+                                "duration_s": dur, "start": 0, "end": None,
+                                "source": f"https://www.youtube.com/watch?v={e['id']}",
+                                "url": f"https://www.youtube.com/watch?v={e['id']}",
+                                "channel": channel_url.rstrip("/").split("/")[-1]})
+        except Exception as e:
+            print(f"Can't list {channel_url}/{tab}: {e}")
+    return out
+
+
+def download_manual(url: str, dest: str) -> str:
+    """A file you put in Google Drive (shared 'Anyone with the link') or any direct link."""
+    if os.path.exists(dest):
+        return dest
+    if "drive.google.com" in url:
+        import gdown
+        gdown.download(url, dest, quiet=True, fuzzy=True)
+    else:
+        run(["curl", "-sSfL", "--retry", "3", "-o", dest, url], timeout=1800)
+    return dest
+
+
+def fixed_source(cfg: dict) -> dict:
+    """Campaigns that allow only ONE video (e.g. a stream from a set start time)."""
+    manual = os.environ.get(cfg.get("manual_source_env", ""), "").strip() if cfg.get("manual_source_env") else ""
+    base = {"uuid": f"fixed:{cfg['name']}", "title": cfg["name"], "duration_s": 0, "channel": ""}
+    if manual:
+        os.makedirs(CACHE_DIR, exist_ok=True)
+        path = download_manual(manual, os.path.join(CACHE_DIR, "manual_source.mp4"))
+        start = int(os.environ.get(cfg["manual_source_env"] + "_START", "0") or 0)
+        return {**base, "kind": "local", "path": path, "source": path, "url": manual, "start": start, "end": None}
+    return {**base, "kind": "youtube", "source": cfg["youtube_url"], "url": cfg["youtube_url"],
+            "start": cfg.get("source_start", 0), "end": cfg.get("source_end")}
+
+
 def pick_vod(cfg: dict, state: dict) -> dict | None:
+    if cfg.get("source") == "youtube_fixed":
+        return fixed_source(cfg)
     manual = os.environ.get("VOD_URL", "").strip()
     if manual and cfg.get("kick_channel") and f"kick.com/{cfg['kick_channel']}/" in manual:
         return vod_from_url(manual)
@@ -115,7 +169,12 @@ def pick_vod(cfg: dict, state: dict) -> dict | None:
     skip = re.compile(cfg["skip_title"], re.I) if cfg["skip_title"] else None
     prefer = re.compile(cfg["prefer_title"], re.I) if cfg["prefer_title"] else None
     need = re.compile(cfg["require_title"], re.I) if cfg.get("require_title") else None
-    channels = [cfg["kick_channel"]] if cfg.get("kick_channel") else category_channels(cfg)
+    if cfg.get("kick_channel"):
+        channels = [cfg["kick_channel"]]
+    elif cfg.get("kick_category"):
+        channels = category_channels(cfg)
+    else:
+        channels = []
     vods = []
     for ch in channels:
         try:
@@ -138,7 +197,14 @@ def pick_vod(cfg: dict, state: dict) -> dict | None:
         for vod in fresh:
             if prefer.search(vod["title"]):
                 return vod
-    return fresh[0] if fresh else None
+    if fresh:
+        return fresh[0]
+    for ch in cfg.get("youtube_channels", []):  # backup source: the creator's YouTube
+        for vod in youtube_latest(ch):
+            if vod["uuid"] not in done and not (skip and skip.search(vod["title"])):
+                print(f"Kick had nothing new - using YouTube: {vod['title']}")
+                return vod
+    return None
 
 
 def variant_urls(master_url: str) -> tuple[str, str]:
@@ -164,10 +230,11 @@ def http_opts(url: str) -> list[str]:
     return ["-user_agent", UA] if url.startswith("http") else []
 
 
-def load_audio(url: str) -> np.ndarray:
+def load_audio(url: str, start: float = 0) -> np.ndarray:
     print("Decoding VOD audio for analysis (this is the slow part)...")
+    seek = ["-ss", str(start)] if start else []
     proc = subprocess.run(
-        ["ffmpeg", "-nostdin", "-loglevel", "error", *http_opts(url),
+        ["ffmpeg", "-nostdin", "-loglevel", "error", *http_opts(url), *seek,
          "-t", str(MAX_ANALYSE_SECONDS), "-i", url,
          "-vn", "-ac", "1", "-ar", str(SR), "-f", "s16le", "-"],
         capture_output=True, check=True,
@@ -177,7 +244,7 @@ def load_audio(url: str) -> np.ndarray:
     return audio
 
 
-def find_peaks(audio: np.ndarray) -> list[int]:
+def find_peaks(audio: np.ndarray, used: list | None = None) -> list[int]:
     secs = len(audio) // SR
     frames = audio[: secs * SR].reshape(secs, SR)
     rms_db = 20 * np.log10(np.sqrt((frames ** 2).mean(axis=1)) + 1e-9)
@@ -188,6 +255,8 @@ def find_peaks(audio: np.ndarray) -> list[int]:
     score = smooth - baseline
     score[:120] = -99
     score[-60:] = -99
+    for a, b in used or []:  # moments already clipped from a fixed source
+        score[max(0, int(a) - 40): int(b) + 40] = -99
     peaks = []
     for idx in np.argsort(score)[::-1]:
         if len(peaks) >= N_CANDIDATES or score[idx] < -50:
@@ -400,10 +469,43 @@ def main(campaign: str, state: dict | None = None, quiet_no_vod: bool = False) -
     if cfg.get("logo") and not os.path.exists(cfg["logo"]["file"]):
         send_email(f"{tag} Logo file missing", f"Upload the logo to {cfg['logo']['file']} in the repo.")
         return False
-    low_url, best_url = variant_urls(vod["source"])
+    kind = vod.get("kind", "kick")
+    fixed = cfg.get("source") == "youtube_fixed"
+    best_url = None
+    try:
+        if kind == "kick":
+            low_url, best_url = variant_urls(vod["source"])
+            audio_src = low_url
+        elif kind == "youtube":
+            os.makedirs(CACHE_DIR, exist_ok=True)
+            audio_src = os.path.join(CACHE_DIR, f"{campaign}_{vod['uuid'].replace(':', '_')}_audio.m4a")
+            if not os.path.exists(audio_src):
+                section = ["--download-sections", f"*{vod['start']}-{vod['end'] or 'inf'}"] \
+                    if (vod["start"] or vod["end"]) else []
+                yt_dlp(["-f", "ba[ext=m4a]/ba", *section, "-o", audio_src, vod["source"]])
+        else:
+            audio_src = vod["path"]
+        audio = load_audio(audio_src, vod["start"] if kind == "local" else 0)
+    except Exception as e:
+        hint = ""
+        if fixed and cfg.get("manual_source_env"):
+            hint = (f"\n\nYouTube probably blocked GitHub's server. Fix: download the video on your PC "
+                    f"(from {vod['url']}, from {vod['start'] // 3600}:{vod['start'] % 3600 // 60:02d}:{vod['start'] % 60:02d} "
+                    f"to the end), put it in Google Drive (Share -> Anyone with the link), and save that link in "
+                    f"GitHub -> Settings -> Secrets and variables -> Actions -> Variables as {cfg['manual_source_env']}.")
+        send_email(f"{tag} Couldn't download the source", f"{vod['url']}\nError: {str(e)[:500]}{hint}")
+        return False
 
-    audio = load_audio(low_url)
-    peaks = find_peaks(audio)
+    used_key = f"{campaign}:{kind}"
+    used = state.get("used_windows", {}).get(used_key, []) if fixed else []
+    peaks = find_peaks(audio, used)
+    if fixed and not peaks:
+        state.setdefault("retired", []).append(campaign)
+        state.setdefault("used_up", {})[campaign] = True
+        save_state(state)
+        send_email(f"{tag} All moments used up - campaign retired",
+                   f"Every usable moment of the allowed footage has been clipped. {cfg['name']} is now retired.")
+        return False
     candidates = transcribe_windows(audio, peaks, cfg["language"])
     del audio
     pb = load_playbook(campaign)
@@ -411,8 +513,12 @@ def main(campaign: str, state: dict | None = None, quiet_no_vod: bool = False) -
         print(f"{tag} Using playbook from {pb.get('updated')}: {pb.get('summary', '')[:200]}")
     clips = choose_clips(cfg, candidates, vod["title"], pb)
 
-    state.setdefault("processed_vods", []).append(vod["uuid"])
-    state["processed_vods"] = state["processed_vods"][-300:]
+    if fixed:
+        state.setdefault("used_windows", {}).setdefault(used_key, []).extend(
+            [[round(c["start"]), round(c["end"])] for c in clips])
+    else:
+        state.setdefault("processed_vods", []).append(vod["uuid"])
+        state["processed_vods"] = state["processed_vods"][-300:]
     save_state(state)
 
     if not clips:
@@ -426,15 +532,31 @@ def main(campaign: str, state: dict | None = None, quiet_no_vod: bool = False) -
                        "post this same video on TikTok (caption below) and submit that link too.\n")
 
     for i, clip in enumerate(clips, 1):
-        out = os.path.join(OUTPUT_DIR, f"{campaign}_{vod['uuid'][:8]}_{i}.mp4")
+        safe_id = re.sub(r"[^A-Za-z0-9_-]", "", vod["uuid"].split(":")[-1])[:10]
+        out = os.path.join(OUTPUT_DIR, f"{campaign}_{safe_id}_{int(clip['start'])}_{i}.mp4")
         print(f"Rendering clip {i}: {clip['start']:.0f}-{clip['end']:.0f}s - {clip['hook']}")
         style = {**DEFAULT_STYLE, **pb.get("style", {})}
-        render_clip(best_url, clip, out, style, cfg.get("logo"))
+        if kind == "kick":
+            render_clip(best_url, clip, out, style, cfg.get("logo"))
+        elif kind == "youtube":
+            sec = os.path.join(CACHE_DIR, os.path.basename(out).replace(".mp4", "_src.mp4"))
+            a, b = vod["start"] + clip["start"], vod["start"] + clip["end"]
+            yt_dlp(["-f", "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/b[height<=1080]/b",
+                    "--download-sections", f"*{a:.1f}-{b:.1f}", "--force-keyframes-at-cuts",
+                    "--merge-output-format", "mp4", "-o", sec, vod["source"]])
+            render_clip(sec, {**clip, "start": 0.0, "end": clip["end"] - clip["start"]}, out, style, cfg.get("logo"))
+        else:  # local file: timeline starts at vod["start"]
+            render_clip(vod["path"], {**clip, "start": clip["start"] + vod["start"],
+                                      "end": clip["end"] + vod["start"]}, out, style, cfg.get("logo"))
 
-        title = (clip["youtube_title"] or clip["hook"] or cfg["name"]) + cfg["title_suffix"]
+        base_title = clip["youtube_title"] or clip["hook"] or cfg["name"]
+        must = cfg.get("must_mention")
+        if must and must.lower() not in base_title.lower():
+            base_title = f"{base_title[:70]} | {must}"
+        title = base_title + cfg["title_suffix"]
         extra = [h for h in pb.get("hashtags", []) if h.lower() not in cfg["description"].lower()
                  and h.lower() not in title.lower()][:4]
-        description = f"{clip['youtube_title']}\n\n{cfg['description'].replace('{channel}', vod.get('channel') or cfg.get('kick_channel') or '')}" + (
+        description = f"{clip['youtube_title']}\n\n{cfg['description'].replace('{channel}', vod.get('channel') or cfg.get('kick_channel') or '')}\nSource: {vod['url']}" + (
             " " + " ".join(extra) if extra else "")
         attached = os.path.getsize(out) < EMAIL_SAFE_BYTES
         info = (f"{cfg['name']} clip: {clip['hook']}\n"

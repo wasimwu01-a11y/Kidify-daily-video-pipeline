@@ -32,7 +32,8 @@ def main():
     save_state(state)
     camps = all_campaigns(state)
     eligible = [k for k, c in camps.items()
-                if c.get("enabled", True) and (c.get("kick_channel") or c.get("kick_category"))
+                if c.get("enabled", True)
+                and (c.get("kick_channel") or c.get("kick_category") or c.get("source") == "youtube_fixed")
                 and "youtube" in c.get("platforms", ["youtube"])]
     forced = os.environ.get("FORCE_CAMPAIGN", "").strip()
     if forced:
