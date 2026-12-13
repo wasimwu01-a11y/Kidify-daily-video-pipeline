@@ -112,7 +112,9 @@ def vod_from_url(url: str) -> dict:
 # ---------------- YouTube / manual sources ----------------
 
 def yt_dlp(args: list[str], timeout: int = 2400):
-    return run(["yt-dlp", "--no-progress", "--no-warnings", "--retries", "3", *args], timeout=timeout)
+    cookies = os.environ.get("YT_COOKIES_FILE", "")
+    auth = ["--cookies", cookies] if cookies and os.path.getsize(cookies) > 0 else []
+    return run(["yt-dlp", "--no-progress", "--no-warnings", "--retries", "3", *auth, *args], timeout=timeout)
 
 
 def youtube_latest(channel_url: str, n: int = 6) -> list[dict]:
@@ -488,11 +490,16 @@ def main(campaign: str, state: dict | None = None, quiet_no_vod: bool = False) -
         audio = load_audio(audio_src, vod["start"] if kind == "local" else 0)
     except Exception as e:
         hint = ""
+        if "not a bot" in str(e) or "Sign in" in str(e):
+            hint = ("\n\nYouTube blocked GitHub's server. "
+                    + ("Your YOUTUBE_COOKIES have probably expired: export a fresh cookies.txt (private window, "
+                       "throwaway account) and replace the secret."
+                       if os.environ.get("YT_COOKIES_FILE") else
+                       "Add a YOUTUBE_COOKIES secret (cookies.txt from a throwaway YouTube account) so the agent can sign in."))
         if fixed and cfg.get("manual_source_env"):
-            hint = (f"\n\nYouTube probably blocked GitHub's server. Fix: download the video on your PC "
-                    f"(from {vod['url']}, from {vod['start'] // 3600}:{vod['start'] % 3600 // 60:02d}:{vod['start'] % 60:02d} "
-                    f"to the end), put it in Google Drive (Share -> Anyone with the link), and save that link in "
-                    f"GitHub -> Settings -> Secrets and variables -> Actions -> Variables as {cfg['manual_source_env']}.")
+            hint += (f"\n\nOr: download it on your PC (from {vod['start'] // 3600}:{vod['start'] % 3600 // 60:02d}:"
+                     f"{vod['start'] % 60:02d} to the end), put it in Google Drive (Share -> Anyone with the link) and "
+                     f"save that link as the repo variable {cfg['manual_source_env']}.")
         send_email(f"{tag} Couldn't download the source", f"{vod['url']}\nError: {str(e)[:500]}{hint}")
         return False
 
