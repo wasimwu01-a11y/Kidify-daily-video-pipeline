@@ -480,6 +480,21 @@
         "Photos: Vice City",
         "Launch Trailer"
       ]
+    },
+    {
+      "campaign": "expedia",
+      "video_id": "OvriaiMKEPw",
+      "date": "2026-12-13",
+      "hook": "Expedia gave him $10K for Hong Kong",
+      "title": "Expedia Gave This Fan $10,000 to Go to Hong Kong #IShowSpeed #Expedia #Shorts",
+      "style": {
+        "hook_text": "upper",
+        "subtitle_case": "upper",
+        "subtitle_size": "large",
+        "words_per_caption": 4,
+        "framing": "big_center"
+      },
+      "length_s": 20
     }
   ],
   "scout_seen": {
@@ -619,33 +634,7 @@
       "created": "2026-12-04"
     }
   },
-  "pending": {
-    "f23a1d": {
-      "token": "EcG69o3XERHDFMiY",
-      "campaign": "expedia",
-      "file": "expedia_IShowSpeed_251_1.mp4",
-      "run_id": "49156777757",
-      "title": "Expedia Gave This Fan $10,000 to Go to Hong Kong #IShowSpeed #Expedia #Shorts",
-      "description": "Expedia Gave This Fan $10,000 to Go to Hong Kong\n\nIShowSpeed x Expedia travel segment\n\n#IShowSpeed #Expedia #travel #shorts\nSource: https://www.youtube.com/watch?v=Kyv61l2vF6M #Wholesome #FanSurprise",
-      "tags": [
-        "IShowSpeed",
-        "Expedia",
-        "Speed",
-        "travel"
-      ],
-      "language": "en",
-      "hook": "Expedia gave him $10K for Hong Kong",
-      "style": {
-        "hook_text": "upper",
-        "subtitle_case": "upper",
-        "subtitle_size": "large",
-        "words_per_caption": 4,
-        "framing": "big_center"
-      },
-      "length_s": 20,
-      "created": "2026-12-13"
-    }
-  },
+  "pending": {},
   "last_used": {
     "tjr": "2026-11-24",
     "clipup": "2026-11-26",
