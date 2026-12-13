@@ -96,6 +96,18 @@ jobs:
       - name: Set run date
         run: echo "RUN_DATE=$(date -u +%Y-%m-%d)" >> "$GITHUB_ENV"
 
+      - name: YouTube sign-in cookies (optional, from the YOUTUBE_COOKIES secret)
+        env:
+          YOUTUBE_COOKIES: ${{ secrets.YOUTUBE_COOKIES }}
+        run: |
+          if [ -n "$YOUTUBE_COOKIES" ]; then
+            printf '%s\n' "$YOUTUBE_COOKIES" > "$RUNNER_TEMP/yt_cookies.txt"
+            echo "YT_COOKIES_FILE=$RUNNER_TEMP/yt_cookies.txt" >> "$GITHUB_ENV"
+            echo "YouTube cookies loaded."
+          else
+            echo "No YouTube cookies set."
+          fi
+
       - name: Scout campaigns (new ones to join, retire finished ones)
         id: scout
         if: github.event_name == 'schedule' || inputs.run_scout
