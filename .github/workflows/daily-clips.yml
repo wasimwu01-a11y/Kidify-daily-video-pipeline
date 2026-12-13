@@ -43,6 +43,7 @@ jobs:
     timeout-minutes: 150
 
     env:
+      PYTHONUNBUFFERED: "1"
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
       YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
@@ -52,6 +53,8 @@ jobs:
       GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
       EMAIL_TO: ${{ secrets.EMAIL_TO }}
       APPROVE_URL: ${{ vars.APPROVE_URL }}   # the Google Apps Script link (optional)
+      EXPEDIA_SOURCE_URL: ${{ vars.EXPEDIA_SOURCE_URL }}              # only if YouTube blocks the download
+      EXPEDIA_SOURCE_URL_START: ${{ vars.EXPEDIA_SOURCE_URL_START }}
 
     steps:
       - name: Checkout repo
@@ -68,7 +71,15 @@ jobs:
           sudo apt-get install -y ffmpeg fonts-dejavu-core
 
       - name: Install dependencies
-        run: pip install -r requirements-clips.txt
+        run: |
+          pip install -r requirements-clips.txt
+          mkdir -p logs
+
+      - name: Install Deno (yt-dlp needs it for YouTube)
+        continue-on-error: true
+        uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
 
       - name: Cache Whisper model
         uses: actions/cache@v4
@@ -86,28 +97,43 @@ jobs:
         run: echo "RUN_DATE=$(date -u +%Y-%m-%d)" >> "$GITHUB_ENV"
 
       - name: Scout campaigns (new ones to join, retire finished ones)
+        id: scout
         if: github.event_name == 'schedule' || inputs.run_scout
         continue-on-error: true
-        run: python scripts/clips/scout.py
+        run: python scripts/clips/scout.py 2>&1 | tee logs/scout.log; exit ${PIPESTATUS[0]}
 
       - name: Research what's getting views (top clips + trending Shorts)
+        id: research
         continue-on-error: true
         env:
           FORCE_RESEARCH: ${{ inputs.refresh_research }}
-        run: python scripts/clips/research.py
+        run: python scripts/clips/research.py 2>&1 | tee logs/research.log; exit ${PIPESTATUS[0]}
 
       - name: Today's YouTube clip (waits for your approval before posting)
+        id: youtube
         if: always() && (github.event_name == 'schedule' || inputs.run_youtube)
         continue-on-error: true
         env:
           VOD_URL: ${{ inputs.vod_url }}
           FORCE_CAMPAIGN: ${{ inputs.campaign }}
-        run: python scripts/clips/daily.py
+        run: python scripts/clips/daily.py 2>&1 | tee logs/youtube.log; exit ${PIPESTATUS[0]}
 
       - name: Tokyo Girl TikTok edit (email)
+        id: tokyo
         if: always() && (github.event_name == 'schedule' || inputs.run_tokyo_girl)
         continue-on-error: true
-        run: python scripts/clips/tokyo_girl.py
+        run: python scripts/clips/tokyo_girl.py 2>&1 | tee logs/tokyo.log; exit ${PIPESTATUS[0]}
+
+      - name: Email me if a step failed
+        if: always()
+        continue-on-error: true
+        env:
+          OUTCOME_SCOUT: ${{ steps.scout.outcome }}
+          OUTCOME_RESEARCH: ${{ steps.research.outcome }}
+          OUTCOME_YOUTUBE: ${{ steps.youtube.outcome }}
+          OUTCOME_TOKYO: ${{ steps.tokyo.outcome }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: python scripts/clips/notify_failure.py
 
       - name: Save state
         if: always()
