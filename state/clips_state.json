@@ -33,7 +33,8 @@
     "waited 13 years for this / waited 13 years for this / waited 13 years for this",
     "Rumor: Trailer 2 cuts north every time / Theory: Grassrivers is NOT the full map / Rockstar really said trust the process",
     "What Jason planned for launch night: / What actually happened: / Me too Jason. Me too.",
-    "What Jason planned: a quiet beach day / What Lucia planned: one small armed robbery / They both showed up. It went fine."
+    "What Jason planned: a quiet beach day / What Lucia planned: one small armed robbery / They both showed up. It went fine.",
+    "I waited 13 years to drive into a sunset like this / I waited 13 years to drive into a sunset like this / I waited 13 years to drive into a sunset like this"
   ],
   "posted": [
     {
@@ -461,6 +462,24 @@
         "Clip: Lucia Caminos Video Clip",
         "Clip: Jason Duval Video Clip"
       ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-13",
+      "hook": "I waited 13 years to drive into a sunset like this",
+      "title": "She really said take the long way home. \n#GTA6 #ViceCity #GTA6Trailer #Rockstar #GTA6Lucia #gta6edit #gtavi #rockstargam",
+      "style": {
+        "hook_text": "sentence",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Clip: Official Cover Art Landscape",
+        "Photos: Vice City",
+        "Launch Trailer"
+      ]
     }
   ],
   "scout_seen": {
@@ -493,17 +512,17 @@
     "051002dd-5c46-43d0-a446-43f2957ba3a9": "2026-11-19",
     "f0b0fbac-c754-45e5-96f6-aef8796dac91": "2026-11-19",
     "f7ac5280-4d8b-4f96-9c49-351a0c1f6477": "2026-11-19",
-    "ab601e43-9404-4375-8e1e-2b49db1aef26": "2026-11-20",
+    "ab601e43-9404-4375-8e1e-2b49db1aef26": "2026-12-13",
     "c7a8e7c2-6989-4361-914f-f9571578a9b9": "2026-11-20",
     "2badbd14-942f-4098-b310-a76fa99813d6": "2026-11-20",
-    "3d9ef19f-1256-47ca-b630-e33e2c923969": "2026-11-20",
+    "3d9ef19f-1256-47ca-b630-e33e2c923969": "2026-12-13",
     "acfaab94-d1ca-4ed0-9834-7d69b5a4cb4b": "2026-11-20",
     "c8248144-389f-411c-9940-5abbb0a5f2ce": "2026-11-20",
     "e9a910b6-2d87-41af-9438-6b568f3436c3": "2026-11-20",
     "079cf4a5-9629-4a7a-b4e8-ca33d5b40258": "2026-11-21",
     "76893dce-b122-4a37-8042-c8d7229d086d": "2026-11-22",
     "5a0781f5-2721-43cb-bc76-72882dd9b0e9": "2026-11-22",
-    "485fd01a-6710-4cce-a0e7-723de8990827": "2026-11-22",
+    "485fd01a-6710-4cce-a0e7-723de8990827": "2026-12-13",
     "207a3da1-3aae-4cfb-a263-c8503c687134": "2026-11-22",
     "bb66f9eb-b90e-4dd0-8cee-9f3cd566c9a0": "2026-11-23",
     "f0828cdc-e8c0-4119-8dc5-3f35f02b8721": "2026-11-23",
@@ -511,12 +530,12 @@
     "91c5082d-7c89-4359-8653-db87a4ca01d5": "2026-11-24",
     "c3e0abdc-c0d9-46bf-ad79-c6800cd7d4e3": "2026-11-24",
     "098c2c7a-a338-4638-a53f-3de82008151c": "2026-11-25",
-    "ea416af3-f1aa-4b56-9c8b-f2a51e6d6df4": "2026-11-25",
+    "ea416af3-f1aa-4b56-9c8b-f2a51e6d6df4": "2026-12-13",
     "fe4d1c34-4ed5-4895-9995-0d63bb5cb5a8": "2026-11-25",
     "93b81d7f-211f-4961-95c7-93b2b78f087d": "2026-11-25",
     "19d077ab-9fe1-4687-aa2e-f016328d462b": "2026-11-25",
     "fb4b6ff1-4f22-446e-82d8-6bc9e2ba6278": "2026-11-25",
-    "401f9458-d426-47fb-9f8f-83002a162cb5": "2026-11-26",
+    "401f9458-d426-47fb-9f8f-83002a162cb5": "2026-12-13",
     "9a53cf91-e0ac-4157-bed0-81eb7095827d": "2026-11-26",
     "463491d6-3df2-4dd2-ae32-1d1d5d8b1735": "2026-11-27",
     "6711aef7-f017-4b92-a02b-2dad1e211ea9": "2026-11-27",
@@ -547,37 +566,29 @@
     "a2730f07-3202-4e24-8b92-9d7a34e29383": "2026-12-04",
     "7ff163d1-4dc2-4a35-817a-32da1e0bb1ab": "2026-12-04",
     "0c325871-d6b5-48e5-a19b-1f8f75a4839c": "2026-12-04",
-    "c0667886-bde2-450f-9225-f2de9926148d": "2026-12-04"
+    "c0667886-bde2-450f-9225-f2de9926148d": "2026-12-04",
+    "aa0b3e29-0080-42c8-9e0d-a1cce1d3a738": "2026-12-13",
+    "a653485c-cee6-491f-92ea-9dd089eb3de9": "2026-12-13",
+    "60e6cbf1-73fb-4c96-b7f8-3b94d5806a31": "2026-12-13",
+    "9fda5bc0-df73-41e0-a6e6-b46ca36b4fcc": "2026-12-13",
+    "acaf5c9e-d6d9-412f-85de-9fd2593be893": "2026-12-13",
+    "214bf1e1-be34-4cb0-be20-2fff2e2c9c35": "2026-12-13",
+    "da1b48e8-d67c-43ad-8518-93ac6fa936f4": "2026-12-13",
+    "d6a4a39c-9c71-4d07-9f06-1539d4cd542e": "2026-12-13",
+    "9518840f-dcd7-4103-8aac-c4796c9a2e4a": "2026-12-13",
+    "488d8a64-6c64-446d-8038-b74001934705": "2026-12-13",
+    "e2b071b6-96a0-4fa8-8f9a-23df436d9016": "2026-12-13",
+    "f54dd017-cca5-4bf9-abc3-6b69545f814b": "2026-12-13",
+    "adf47f35-32b1-4f0b-a858-6f7a32fac039": "2026-12-13",
+    "c62ae0ca-97b7-4038-9c20-d0016add93cc": "2026-12-13",
+    "63d6a48f-54de-4e75-84f9-eca6ef13023b": "2026-12-13",
+    "0d341d7d-e390-4807-9149-9b5294dff3e6": "2026-12-13",
+    "7610267f-aa08-45b4-9975-6acf0faeca1a": "2026-12-13",
+    "1753e992-020d-4224-81ab-503bc5a72516": "2026-12-13",
+    "1ac16fd4-1149-4f53-8960-3c4d693e3221": "2026-12-13",
+    "3500c36e-531b-4b2e-bed8-3357fd6c86ae": "2026-12-13"
   },
   "candidates": {
-    "6db072": {
-      "slug": "gta_6_x_foltyn",
-      "config": {
-        "name": "GTA 6 x Foltyn",
-        "enabled": true,
-        "kick_channel": "foltyn",
-        "language": "en",
-        "needs_approval": false,
-        "rules": "Clip Foltyn playing GTA 6 from his Kick stream (kick.com/foltyn). Clips must be 20–55 seconds, vertical/9:16 format with subtitles burned in. Focus on hype moments: funny reactions, wild in-game events, big plays, or standout commentary. Must-nots: no dead air, no long loading screens, no political/controversial talk, no gambling content. Keep energy high — hook in the first 2 seconds. Add subtitles for every spoken word. Required hashtags in title/description: #Foltyn #GTA6 #Shorts.",
-        "title_suffix": " #Foltyn #GTA6 #Shorts",
-        "description": "Clip from Foltyn's Kick stream: https://kick.com/foltyn\n\n#Foltyn #GTA6 #Shorts",
-        "tags": [
-          "Foltyn",
-          "GTA6",
-          "Shorts"
-        ],
-        "content_rewards_id": "ec9a0d02-4ff0-4d0d-a85f-9b5bcf699388",
-        "platforms": [
-          "tiktok",
-          "youtube"
-        ],
-        "rate": 1.5,
-        "youtube_query": "GTA 6 x Foltyn",
-        "notes": "Clip Foltyn Playing GTA 6 "
-      },
-      "token": "y8uNqlFdxJ5hpm29",
-      "created": "2026-11-29"
-    },
     "c58c97": {
       "slug": "tjr_trading_clips",
       "config": {
@@ -608,13 +619,48 @@
       "created": "2026-12-04"
     }
   },
-  "pending": {},
+  "pending": {
+    "f23a1d": {
+      "token": "EcG69o3XERHDFMiY",
+      "campaign": "expedia",
+      "file": "expedia_IShowSpeed_251_1.mp4",
+      "run_id": "49156777757",
+      "title": "Expedia Gave This Fan $10,000 to Go to Hong Kong #IShowSpeed #Expedia #Shorts",
+      "description": "Expedia Gave This Fan $10,000 to Go to Hong Kong\n\nIShowSpeed x Expedia travel segment\n\n#IShowSpeed #Expedia #travel #shorts\nSource: https://www.youtube.com/watch?v=Kyv61l2vF6M #Wholesome #FanSurprise",
+      "tags": [
+        "IShowSpeed",
+        "Expedia",
+        "Speed",
+        "travel"
+      ],
+      "language": "en",
+      "hook": "Expedia gave him $10K for Hong Kong",
+      "style": {
+        "hook_text": "upper",
+        "subtitle_case": "upper",
+        "subtitle_size": "large",
+        "words_per_caption": 4,
+        "framing": "big_center"
+      },
+      "length_s": 20,
+      "created": "2026-12-13"
+    }
+  },
   "last_used": {
     "tjr": "2026-11-24",
-    "clipup": "2026-11-26"
+    "clipup": "2026-11-26",
+    "expedia": "2026-12-13"
   },
   "retired": [
     "tjr",
     "clipup"
-  ]
+  ],
+  "used_windows": {
+    "expedia:youtube": [
+      [
+        252,
+        272
+      ]
+    ]
+  }
 }

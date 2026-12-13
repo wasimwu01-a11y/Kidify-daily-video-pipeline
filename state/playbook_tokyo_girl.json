@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-03",
-  "summary": "Every top performer in this campaign stakes everything on one sentence of on-screen text that IS the joke — held static for the full clip, never narrating the footage. The #1 clip (2.9M) proves that a specific, slightly absurd first-person or character-voice confession ('Lucia knows the fake shower method') with 1-2 crying/shocked emojis obliterates generic hype content. The #2 clip (704K) confirms absurd specificity wins: a redneck truck with an explosive bathtub of piss outperforms any broad GTA 6 hype post. Clips #3 and #5 prove the Jason-and-Lucia couple/character-voice meme is the second strongest template: low-fi sentence case text, warm Vice City daylight, one relatable character complaint. The separator between 2.9M and 50K is a single variable: how specific, surprising, and self-c",
+  "updated": "2026-12-13",
+  "summary": "Both campaign chart-toppers (2.9M and 1.98M) confirm the same mechanic: one sentence of on-screen text, held completely static for the entire clip, that IS the joke — the footage just illustrates it. The punchline is always absurdly specific ('fake shower method', 'You sir are a fish') and written in a character- or player-voice confession/accusation. Sentence case, no caps-lock shouting, 1–2 emojis maximum. The trending YouTube data adds one new signal: 'discovery/experiment' framing ('What Happens If You Crouch in a Pool') earns 20M+ — this format is unrepresented in our campaign and is the clearest white-space opportunity. The separator between 2M+ and sub-100K is entirely whether the text sentence is specific enough to be a standalone joke with zero visual context — if it needs the foo",
   "moments_to_pick": [
-    "Absurd discovery meme: player stumbles on a weird game mechanic, NPC behaviour, or environmental detail involving Lucia or Jason — framed as a shocked first-person reveal ('Lucia knows the fake shower",
-    "Jason-and-Lucia couple complaint in Lucia's voice: one sentence of exasperated girlfriend energy over a Vice City daylight scene ('jason please cant we just have a normal date' template, proven at 575",
-    "Redneck/Florida-Man object or NPC discovery: GTA 6's Vice City world is packed with absurd environmental details — a specific, gross, or ridiculous object found in the world framed as an innocent vict",
-    "First-person accidental crime against Lucia or Jason: player did something accidentally and is confessing it — self-deprecating, specific, one sentence, crying emoji",
-    "Era/nostalgia beat: a golden-hour or landmark Vice City skyline shot with a '13 years' or 'waited my whole life' hook — dominating YouTube at 28M+ and still zero entries in our campaign",
-    "Fake tutorial or life-hack meme: text reads like a tip ('pro tip: do NOT let Jason drive') but lands as a joke — high shareability because it fakes utility"
+    "Discovery-experiment reveal: a weird GTA 6 physics or mechanic moment framed as a test result — 'what happens if Lucia [absurd specific action]' — matches the 20M YouTube format that is totally absent",
+    "Absurd character-voice confession: Jason or Lucia 'caught' knowing or doing something specific and slightly embarrassing — the #1 at 2.9M is the definitive proof-of-concept, replicate the specificity ",
+    "Innocent victim of NPC or world detail: player accidentally discovers a gross, dangerous, or absurd object/NPC in Vice City environment and reports it in first-person shock — matches #2 'You sir are a",
+    "Lucia-as-protagonist accusation: text written as if Lucia is addressing the player or Jason directly, one sentence, exasperated — proven at 575K in prior cycle data",
+    "Nostalgia/era closer: single warm golden-hour Vice City skyline or landmark shot, text is a '13 years' or 'whole life' confession — 28M+ on YouTube, zero entries in our campaign, direct gap to fill",
+    "Fake pro-tip joke: text reads like a genuine game tutorial line but is actually a character complaint or absurd confession — high share rate because it tricks the scroll reflex before landing the joke"
   ],
   "hook_examples": [
-    "Jason somehow made the date worse 😭🌴",
-    "Nobody told me the alligator was hers 😭😭",
-    "Lucia locked me out of my own car 😭✌️",
-    "I waited 13 years to crash a moped 😭✌️",
-    "Jason packed heat for the beach picnic 😭🙏",
-    "She knows every cheat code I try 😭😱"
+    "Lucia failed the vibe check herself 😭🐊",
+    "Jason passed the alligator his phone number 😭✌️",
+    "I finally tested the fake shower thing 😭😱",
+    "She respawned before I could apologise 😭🌴",
+    "Nobody told Jason that was her iguana 😭😭",
+    "I waited 13 years to get robbed by a seagull 😭✌️"
   ],
-  "title_formula": "Lead with the specific absurd detail in plain spoken language — name a character or object, state what happened, add 1-2 emojis. Under 55 characters. Never open with 'GTA 6'. Pattern: '[Character] [did the specific absurd thing] [emoji]'. Example: 'Lucia locked me out of my own getaway car 😭' or 'No",
-  "caption_formula": "One sentence under 10 words that adds a slight comedic or emotional twist — must NOT repeat the on-screen text word for word. Line break. '🎵 Tokyo Girl — Passive' (required every post). Line break. Hashtag block. Total under 140 characters excluding hashtags. Example: 'She really said not my problem",
+  "title_formula": "Lead with the specific absurd detail in plain spoken English — name the character or object, state the exact thing that happened, add 1–2 emojis. Under 55 characters. Never open with 'GTA 6' as the first two words. Pattern: '[Character/player] [did the precise absurd thing] [emoji]'. E.g. 'Lucia fai",
+  "caption_formula": "One sentence under 10 words that adds a slight comedic or emotional angle — must NOT repeat the on-screen text word for word. Line break. '🎵 Tokyo Girl — Passive' (required every post). Line break. Hashtag block. Total body under 140 characters excluding hashtags. E.g. 'She really said not today. 🎵 ",
   "hashtags": [
     "#gta6",
     "#gta6edit",
@@ -39,13 +39,13 @@
     "framing": "blur_fill"
   },
   "avoid": [
-    "Splitting the punchline across 3 separate text beats — the #1 clip at 2.9M holds ONE sentence static for the entire 14 seconds; fragmented jokes kill the laugh before it lands, every time",
-    "Night-interior or dark low-contrast shots — white sentence-case text becomes unreadable; every top clip uses warm daylight or well-lit indoor scenes",
-    "Generic hype language with no specific noun — 'this game is incredible' earns nothing; 'explosive bathtub of piss' earns 704K; absurd specificity is the entire strategy",
-    "Any text that narrates what is visually happening on screen — the text must be a confession, complaint, or reveal that works independently of the footage",
-    "Song credit or 'Tokyo Girl' anywhere in on-screen text — caption only, campaign rule, no exceptions",
-    "Any voiceover, dialogue, or game audio — silent edit with Tokyo Girl added in TikTok/IG only"
+    "Splitting the punchline across the 3 beats — the #1 clip (2.9M) and #2 clip (1.98M) both hold one sentence completely static for the entire duration; fragmented three-beat storytelling kills the joke ",
+    "Dark or low-contrast interior shots — white sentence-case text disappears; every top clip uses warm daylight or well-lit indoor scenes at minimum",
+    "Generic hype language with no specific noun — 'this game looks insane' earns nothing; 'You sir are a fish' at 1.98M is the gold standard; the more absurdly precise the noun, the higher the ceiling",
+    "Text that narrates what is visually on screen — the sentence must be a confession, accusation, or reveal that is funny with the screen blacked out",
+    "Any mention of Tokyo Girl or the song in the on-screen text — caption credit only, campaign rule, no exceptions",
+    "Any voiceover, dialogue, or game audio — silent edit, music added in TikTok/IG only"
   ],
-  "experiment": "On exactly one clip this cycle, test the colour-coded two-label format visible in rank #5 (Fake Loyalty: / True Loyalty:) applied to a Jason-and-Lucia situation: Beat 1 — warm Vice City exterior, text 'What Jason planned: 🌴✌️'; Beat 2 — same location slightly closer, text 'What actually happened: 😭🔥",
-  "our_results_note": "First cycle with live campaign data. The peer benchmark is now definitive: single-sentence static confessional with absurd specificity = 2.9M (#1); same format with a weaker/less specific sentence = 704K (#2); character-voice couple complaint over warm daylight = 575K (#3). The static one-sentence f"
+  "experiment": "On exactly one clip this cycle, test the 'discovery-experiment' framing borrowed from the 20M YouTube hit: Beat 1 — overhead or wide Vice City exterior, text 'We tested what Lucia does if you 🐊'; Beat 2 — closer angle showing the action; Beat 3 — result angle, text unchanged (same static sentence th",
+  "our_results_note": "No posts from our own channel yet this cycle. Peer benchmark remains definitive: single-sentence static confessional with absurd character-specific noun = 2.9M (#1 campaign); same format with a looser sentence = 1.98M (#2 campaign). Every view differential in the top clips traces back to one variabl"
 }
