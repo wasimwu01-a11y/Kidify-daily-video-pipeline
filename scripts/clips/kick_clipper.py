@@ -136,6 +136,41 @@ def youtube_latest(channel_url: str, n: int = 6) -> list[dict]:
     return out
 
 
+def media_seconds(path: str) -> float:
+    try:
+        r = run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path])
+        return float(r.stdout.strip() or 0)
+    except Exception:
+        return 0.0
+
+
+def youtube_section(url: str, a: float, b: float, out: str):
+    """Downloads [a, b] seconds of a YouTube video as mp4, checking the result.
+    Method 1: yt-dlp's section download. Method 2 (if that comes back empty/short):
+    ask yt-dlp for the direct stream links and cut the section with FFmpeg."""
+    want = b - a
+    try:
+        yt_dlp(["-f", "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/b[height<=1080]/b",
+                "--download-sections", f"*{a:.1f}-{b:.1f}", "--force-keyframes-at-cuts",
+                "--force-overwrites", "--merge-output-format", "mp4", "-o", out, url])
+    except Exception as e:
+        print(f"Section download failed ({e}) - trying direct links")
+    if os.path.exists(out) and media_seconds(out) >= want - 3:
+        return
+    links = yt_dlp(["-g", "-f", "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/b[height<=1080]/b", url],
+                   300).stdout.split()
+    if not links:
+        raise RuntimeError("yt-dlp returned no stream links")
+    inputs = []
+    for link in links[:2]:
+        inputs += [*http_opts(link), "-ss", f"{a:.2f}", "-i", link]
+    maps = ["-map", "0:v:0", "-map", f"{1 if len(links) > 1 else 0}:a:0?"]
+    run(["ffmpeg", "-y", "-nostdin", *inputs, "-t", f"{want:.2f}", *maps,
+         "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-c:a", "aac", out], timeout=1800)
+    if media_seconds(out) < want - 3:
+        raise RuntimeError(f"couldn't download the clip section ({media_seconds(out):.0f}s of {want:.0f}s)")
+
+
 def download_manual(url: str, dest: str) -> str:
     """A file you put in Google Drive (shared 'Anyone with the link') or any direct link."""
     if os.path.exists(dest):
@@ -481,13 +516,19 @@ def main(campaign: str, state: dict | None = None, quiet_no_vod: bool = False) -
         elif kind == "youtube":
             os.makedirs(CACHE_DIR, exist_ok=True)
             audio_src = os.path.join(CACHE_DIR, f"{campaign}_{vod['uuid'].replace(':', '_')}_audio.m4a")
-            if not os.path.exists(audio_src):
-                section = ["--download-sections", f"*{vod['start']}-{vod['end'] or 'inf'}"] \
-                    if (vod["start"] or vod["end"]) else []
-                yt_dlp(["-f", "ba[ext=m4a]/ba", *section, "-o", audio_src, vod["source"]])
+            if not os.path.exists(audio_src) or os.path.getsize(audio_src) < 100_000:
+                # whole audio track (partial downloads of long streams can come back empty);
+                # we skip to the allowed start time when decoding
+                yt_dlp(["-f", "ba[ext=m4a]/ba", "--force-overwrites", "-o", audio_src, vod["source"]])
+            print(f"Audio file: {os.path.getsize(audio_src) / 1e6:.1f} MB")
         else:
             audio_src = vod["path"]
-        audio = load_audio(audio_src, vod["start"] if kind == "local" else 0)
+        audio = load_audio(audio_src, vod["start"] if kind in ("local", "youtube") else 0)
+        if vod.get("end"):
+            audio = audio[: int((vod["end"] - vod["start"]) * SR)]
+        if len(audio) < 5 * 60 * SR:
+            raise RuntimeError(f"the downloaded audio is only {len(audio) / SR:.0f}s long "
+                               f"(file: {os.path.getsize(audio_src) if os.path.exists(audio_src) else 0} bytes)")
     except Exception as e:
         hint = ""
         if "not a bot" in str(e) or "Sign in" in str(e):
@@ -548,9 +589,7 @@ def main(campaign: str, state: dict | None = None, quiet_no_vod: bool = False) -
         elif kind == "youtube":
             sec = os.path.join(CACHE_DIR, os.path.basename(out).replace(".mp4", "_src.mp4"))
             a, b = vod["start"] + clip["start"], vod["start"] + clip["end"]
-            yt_dlp(["-f", "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/b[height<=1080]/b",
-                    "--download-sections", f"*{a:.1f}-{b:.1f}", "--force-keyframes-at-cuts",
-                    "--merge-output-format", "mp4", "-o", sec, vod["source"]])
+            youtube_section(vod["source"], a, b, sec)
             render_clip(sec, {**clip, "start": 0.0, "end": clip["end"] - clip["start"]}, out, style, cfg.get("logo"))
         else:  # local file: timeline starts at vod["start"]
             render_clip(vod["path"], {**clip, "start": clip["start"] + vod["start"],
