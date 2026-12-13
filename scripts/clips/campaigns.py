@@ -79,13 +79,14 @@ Mandatory rules:
 - "hook" and "youtube_title" in English; make clear it's GTA 6.""",
     },
 
-    # ---------------- TJR (Reach) ----------------
-    "tjr": {
+    # ---------------- TJR $100,000 (Reach) ----------------
+    # (the old $50K campaign, "tjr", ended - this is the new one, so it has a new key)
+    "tjr100": {
         "name": "TJR",
         "enabled": True,
-        "content_rewards_id": "33c3d5a9-84a9-40c8-b6e4-9904e4816339",
+        "content_rewards_id": "a2730f07-3202-4e24-8b92-9d7a34e29383",
         "platforms": ["instagram", "tiktok", "youtube"],
-        "rate": 0.75,
+        "rate": 0.50,
         "kick_channel": "tjr",
         "language": "en",
         "clips_per_day": 1,
@@ -105,6 +106,9 @@ Mandatory rules:
   featuring TJR. TJR must be the focus of the clip.
 - NEVER portray TJR in a negative light (no mocking him, no clips of him
   losing his temper at someone, no out-of-context embarrassing moments).
+- No "hate farming": never build a negative or false narrative about him,
+  and never write a hook/title that implies something he didn't say or do.
+- No logos of any kind on the video.
 - Skip gambling/casino talk.
 - English subtitles: clean, correctly spelled, faithful to what is said.
   Fix Whisper's mistakes (tickers, trading terms: SPY, QQQ, NQ, ES, calls, puts).
@@ -117,8 +121,8 @@ Mandatory rules:
 # ---------------- Trend research targets (research.py) ----------------
 # content_rewards_id = the id at the end of the campaign's Content Rewards URL.
 RESEARCH = {
-    "tjr": {
-        "content_rewards_id": "33c3d5a9-84a9-40c8-b6e4-9904e4816339",
+    "tjr100": {
+        "content_rewards_id": "a2730f07-3202-4e24-8b92-9d7a34e29383",
         "youtube_query": "TJR trades",
         "language": "en",
         "notes": "Clips of TJR (day trader/streamer) from his Kick streams.",

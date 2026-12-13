@@ -487,4 +487,4 @@ Don't like it? Just ignore this email - it is never posted. The approval expires
 
 
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else "tjr")
+    main(sys.argv[1] if len(sys.argv) > 1 else "tjr100")
