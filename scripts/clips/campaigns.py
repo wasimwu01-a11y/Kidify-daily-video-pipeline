@@ -86,13 +86,13 @@ Mandatory rules:
         "content_rewards_id": "afeca1a0-f44c-46ad-8194-09d62b56589e",
         "platforms": ["instagram", "tiktok", "youtube"],
         "rate": 1.00,                 # paid from 10,000 views
-        # ONLY this footage is allowed: Speed's 6 Nov stream from 2:46:29 to the end
+        # ONLY this footage is allowed: Speed's 6 Nov stream from 2:46:29 to the end (~8-10 minutes)
         "source": "youtube_fixed",
         "youtube_url": "https://www.youtube.com/watch?v=Kyv61l2vF6M",
-        "source_start": 10589,
+        "source_start": 9989,         # 2:46:29 (the rule text; their link's 2:56:29 is past the video's end)
         "source_end": None,
         # if YouTube blocks GitHub: put the video in Google Drive and save the link as the
-        # repo variable EXPEDIA_SOURCE_URL (+ EXPEDIA_SOURCE_URL_START = seconds if it's the full stream)
+        # repo variable EXPEDIA_SOURCE_URL (+ EXPEDIA_SOURCE_URL_START = 9989 if it's the full stream)
         "manual_source_env": "EXPEDIA_SOURCE_URL",
         "language": "en",
         "clips_per_day": 1,

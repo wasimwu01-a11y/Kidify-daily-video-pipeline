@@ -281,7 +281,8 @@ def load_audio(url: str, start: float = 0) -> np.ndarray:
     return audio
 
 
-def find_peaks(audio: np.ndarray, used: list | None = None) -> list[int]:
+def find_peaks(audio: np.ndarray, used: list | None = None, skip_start: int = 120,
+               skip_end: int = 60) -> list[int]:
     secs = len(audio) // SR
     frames = audio[: secs * SR].reshape(secs, SR)
     rms_db = 20 * np.log10(np.sqrt((frames ** 2).mean(axis=1)) + 1e-9)
@@ -290,8 +291,9 @@ def find_peaks(audio: np.ndarray, used: list | None = None) -> list[int]:
     baseline = np.array([np.median(smooth[max(0, i - half): i + half]) for i in range(0, secs, 10)])
     baseline = np.repeat(baseline, 10)[:secs]
     score = smooth - baseline
-    score[:120] = -99
-    score[-60:] = -99
+    score[:skip_start] = -99   # stream start-up (not needed for an exact allowed segment)
+    if skip_end:
+        score[-skip_end:] = -99
     for a, b in used or []:  # moments already clipped from a fixed source
         score[max(0, int(a) - 40): int(b) + 40] = -99
     peaks = []
@@ -526,9 +528,11 @@ def main(campaign: str, state: dict | None = None, quiet_no_vod: bool = False) -
         audio = load_audio(audio_src, vod["start"] if kind in ("local", "youtube") else 0)
         if vod.get("end"):
             audio = audio[: int((vod["end"] - vod["start"]) * SR)]
-        if len(audio) < 5 * 60 * SR:
-            raise RuntimeError(f"the downloaded audio is only {len(audio) / SR:.0f}s long "
-                               f"(file: {os.path.getsize(audio_src) if os.path.exists(audio_src) else 0} bytes)")
+        if len(audio) < (90 if fixed else 300) * SR:
+            total = media_seconds(audio_src)
+            raise RuntimeError(f"only {len(audio) / SR:.0f}s of audio after the start time "
+                               f"({vod['start'] // 3600}:{vod['start'] % 3600 // 60:02d}:{vod['start'] % 60:02d}); "
+                               f"the whole video is {total // 3600:.0f}:{total % 3600 // 60:02.0f}:{total % 60:02.0f} long")
     except Exception as e:
         hint = ""
         if "not a bot" in str(e) or "Sign in" in str(e):
@@ -546,7 +550,7 @@ def main(campaign: str, state: dict | None = None, quiet_no_vod: bool = False) -
 
     used_key = f"{campaign}:{kind}"
     used = state.get("used_windows", {}).get(used_key, []) if fixed else []
-    peaks = find_peaks(audio, used)
+    peaks = find_peaks(audio, used, skip_start=0 if fixed else 120, skip_end=10 if fixed else 60)
     if fixed and not peaks:
         state.setdefault("retired", []).append(campaign)
         state.setdefault("used_up", {})[campaign] = True
