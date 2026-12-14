@@ -12,7 +12,8 @@
     "95918cf2-b483-4dc9-a893-a8406d2846da",
     "2f0b8f92-a48a-41a5-86e5-29d017acce71",
     "eac4f291-131c-4fb6-b199-4256662fc52f",
-    "6913345e-f969-4ba3-9505-e11b7869f120"
+    "6913345e-f969-4ba3-9505-e11b7869f120",
+    "yt:uz3s7SyDoyQ"
   ],
   "tokyo_girl_history": [
     "PAUSE the trailer at 1:19... / Theory: that sign spells VICE CITY 2 / Rockstar hides everything in plain sight",
@@ -34,7 +35,8 @@
     "Rumor: Trailer 2 cuts north every time / Theory: Grassrivers is NOT the full map / Rockstar really said trust the process",
     "What Jason planned for launch night: / What actually happened: / Me too Jason. Me too.",
     "What Jason planned: a quiet beach day / What Lucia planned: one small armed robbery / They both showed up. It went fine.",
-    "I waited 13 years to drive into a sunset like this / I waited 13 years to drive into a sunset like this / I waited 13 years to drive into a sunset like this"
+    "I waited 13 years to drive into a sunset like this / I waited 13 years to drive into a sunset like this / I waited 13 years to drive into a sunset like this",
+    "Rumor: Mount Kalaga is barely in any trailer / Rumor: Mount Kalaga is barely in any trailer / Rumor: Mount Kalaga is barely in any trailer"
   ],
   "posted": [
     {
@@ -495,6 +497,24 @@
         "framing": "big_center"
       },
       "length_s": 20
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-14",
+      "hook": "Rumor: Mount Kalaga is barely in any trailer",
+      "title": "They showed us the beach and hid the mountain. \n#GTA6 #GTA6Map #RockstarGames #GTA6Theory #MountKalaga #gta6edit #gtavi ",
+      "style": {
+        "hook_text": "sentence",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Photos: Mount Kalaga National Park",
+        "Trailer 2",
+        "Photos: Grassrivers"
+      ]
     }
   ],
   "scout_seen": {
@@ -601,7 +621,9 @@
     "7610267f-aa08-45b4-9975-6acf0faeca1a": "2026-12-13",
     "1753e992-020d-4224-81ab-503bc5a72516": "2026-12-13",
     "1ac16fd4-1149-4f53-8960-3c4d693e3221": "2026-12-13",
-    "3500c36e-531b-4b2e-bed8-3357fd6c86ae": "2026-12-13"
+    "3500c36e-531b-4b2e-bed8-3357fd6c86ae": "2026-12-13",
+    "88116496-6a84-41ca-ac61-57657176a849": "2026-12-14",
+    "3df0428b-15bc-4044-98b7-5aabae483d74": "2026-12-14"
   },
   "candidates": {
     "c58c97": {
@@ -634,11 +656,39 @@
       "created": "2026-12-04"
     }
   },
-  "pending": {},
+  "pending": {
+    "278fef": {
+      "token": "P9i-g-tKnfI1_tbl",
+      "campaign": "tjr100",
+      "file": "tjr100_uz3s7SyDoy_599_1.mp4",
+      "run_id": "49195614902",
+      "title": "TJR Shows His Koenigsegg to a Japanese Ferrari Owner Who's Just a Student #TJR #Shorts",
+      "description": "TJR Shows His Koenigsegg to a Japanese Ferrari Owner Who's Just a Student\n\nClips of TJR (kick.com/tjr | youtube.com/@TJRTrades)\n\n#TJR #trading #daytrading #stocks #shorts\nSource: https://www.youtube.com/watch?v=uz3s7SyDoyQ #tjrtrades #motivation #mindset #money",
+      "tags": [
+        "TJR",
+        "TJR Trades",
+        "trading",
+        "day trading",
+        "stocks"
+      ],
+      "language": "en",
+      "hook": "Student owns a Ferrari in Japan",
+      "style": {
+        "hook_text": "sentence",
+        "subtitle_case": "upper",
+        "subtitle_size": "large",
+        "words_per_caption": 3,
+        "framing": "big_center"
+      },
+      "length_s": 55,
+      "created": "2026-12-14"
+    }
+  },
   "last_used": {
     "tjr": "2026-11-24",
     "clipup": "2026-11-26",
-    "expedia": "2026-12-13"
+    "expedia": "2026-12-13",
+    "tjr100": "2026-12-14"
   },
   "retired": [
     "tjr",
