@@ -515,6 +515,21 @@
         "Trailer 2",
         "Photos: Grassrivers"
       ]
+    },
+    {
+      "campaign": "tjr100",
+      "video_id": "xIEkljwQf-Q",
+      "date": "2026-12-14",
+      "hook": "Student owns a Ferrari in Japan",
+      "title": "TJR Shows His Koenigsegg to a Japanese Ferrari Owner Who's Just a Student #TJR #Shorts",
+      "style": {
+        "hook_text": "sentence",
+        "subtitle_case": "upper",
+        "subtitle_size": "large",
+        "words_per_caption": 3,
+        "framing": "big_center"
+      },
+      "length_s": 55
     }
   ],
   "scout_seen": {
@@ -656,34 +671,7 @@
       "created": "2026-12-04"
     }
   },
-  "pending": {
-    "278fef": {
-      "token": "P9i-g-tKnfI1_tbl",
-      "campaign": "tjr100",
-      "file": "tjr100_uz3s7SyDoy_599_1.mp4",
-      "run_id": "49195614902",
-      "title": "TJR Shows His Koenigsegg to a Japanese Ferrari Owner Who's Just a Student #TJR #Shorts",
-      "description": "TJR Shows His Koenigsegg to a Japanese Ferrari Owner Who's Just a Student\n\nClips of TJR (kick.com/tjr | youtube.com/@TJRTrades)\n\n#TJR #trading #daytrading #stocks #shorts\nSource: https://www.youtube.com/watch?v=uz3s7SyDoyQ #tjrtrades #motivation #mindset #money",
-      "tags": [
-        "TJR",
-        "TJR Trades",
-        "trading",
-        "day trading",
-        "stocks"
-      ],
-      "language": "en",
-      "hook": "Student owns a Ferrari in Japan",
-      "style": {
-        "hook_text": "sentence",
-        "subtitle_case": "upper",
-        "subtitle_size": "large",
-        "words_per_caption": 3,
-        "framing": "big_center"
-      },
-      "length_s": 55,
-      "created": "2026-12-14"
-    }
-  },
+  "pending": {},
   "last_used": {
     "tjr": "2026-11-24",
     "clipup": "2026-11-26",
