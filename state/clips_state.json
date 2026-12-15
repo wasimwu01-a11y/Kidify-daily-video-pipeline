@@ -530,6 +530,21 @@
         "framing": "big_center"
       },
       "length_s": 55
+    },
+    {
+      "campaign": "expedia",
+      "video_id": "yx6Kbo4rFxE",
+      "date": "2026-12-15",
+      "hook": "Expedia Sends Fan to Japan FREE",
+      "title": "Expedia & Speed Surprise This Fan With a Free Trip to Japan #IShowSpeed #Expedia #Shorts",
+      "style": {
+        "hook_text": "upper",
+        "subtitle_case": "upper",
+        "subtitle_size": "large",
+        "words_per_caption": 4,
+        "framing": "big_center"
+      },
+      "length_s": 20
     }
   ],
   "scout_seen": {
@@ -644,33 +659,7 @@
     "519ae3d1-8e01-4781-94e9-720838ab48ac": "2026-12-15"
   },
   "candidates": {},
-  "pending": {
-    "b99fd2": {
-      "token": "VdvAhraf6tMarGis",
-      "campaign": "expedia",
-      "file": "expedia_IShowSpeed_84_1.mp4",
-      "run_id": "49491156694",
-      "title": "Expedia & Speed Surprise This Fan With a Free Trip to Japan #IShowSpeed #Expedia #Shorts",
-      "description": "Expedia & Speed Surprise This Fan With a Free Trip to Japan\n\nIShowSpeed x Expedia travel segment\n\n#IShowSpeed #Expedia #travel #shorts\nSource: https://www.youtube.com/watch?v=Kyv61l2vF6M #Wholesome #FanSurprise",
-      "tags": [
-        "IShowSpeed",
-        "Expedia",
-        "Speed",
-        "travel"
-      ],
-      "language": "en",
-      "hook": "Expedia Sends Fan to Japan FREE",
-      "style": {
-        "hook_text": "upper",
-        "subtitle_case": "upper",
-        "subtitle_size": "large",
-        "words_per_caption": 4,
-        "framing": "big_center"
-      },
-      "length_s": 20,
-      "created": "2026-12-15"
-    }
-  },
+  "pending": {},
   "last_used": {
     "tjr": "2026-11-24",
     "clipup": "2026-11-26",
