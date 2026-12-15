@@ -638,55 +638,59 @@
     "1ac16fd4-1149-4f53-8960-3c4d693e3221": "2026-12-13",
     "3500c36e-531b-4b2e-bed8-3357fd6c86ae": "2026-12-13",
     "88116496-6a84-41ca-ac61-57657176a849": "2026-12-14",
-    "3df0428b-15bc-4044-98b7-5aabae483d74": "2026-12-14"
+    "3df0428b-15bc-4044-98b7-5aabae483d74": "2026-12-14",
+    "d95a817d-c922-4d7f-a533-26f5ffb7c3ec": "2026-12-15",
+    "887f0602-3f2e-47c4-b555-e1027018c42c": "2026-12-15",
+    "519ae3d1-8e01-4781-94e9-720838ab48ac": "2026-12-15"
   },
-  "candidates": {
-    "c58c97": {
-      "slug": "tjr_trading_clips",
-      "config": {
-        "name": "TJR Trading Clips",
-        "enabled": true,
-        "kick_channel": "tjr",
-        "language": "en",
-        "needs_approval": false,
-        "rules": "Clip TJR's Kick stream VODs (kick.com/tjr) into 20–55 second vertical videos. Focus on high-energy trading moments: big wins, big losses, emotional reactions, market predictions, and motivational rants. Add bold, readable subtitles throughout. Do NOT clip anything that could be construed as financial advice presented as fact — keep it entertainment-focused. Do NOT use copyrighted background music. Keep the hook in the first 2 seconds. Must credit TJR in title/description.",
-        "title_suffix": " #TJR #TJRTrades #Shorts",
-        "description": "Clip from TJR's Kick stream: https://kick.com/tjr\n\n#TJR #TJRTrades #Shorts",
-        "tags": [
-          "TJR",
-          "TJRTrades",
-          "Shorts"
-        ],
-        "content_rewards_id": "a2730f07-3202-4e24-8b92-9d7a34e29383",
-        "platforms": [
-          "instagram",
-          "tiktok",
-          "youtube"
-        ],
-        "rate": 0.65,
-        "youtube_query": "TJR Trading Clips",
-        "notes": "Get paid to clip TJR's content. ➡️\n\nYoutube: https://www.youtube.com/@TJRTrades & https://www.youtube.com/@TRichesTrades\nKick: https://kick.com/tjr\nInstagram: https://www.instagram.com/tjr/?hl=en\nTiktok: https://www.tiktok.com/@tylerjrichez?_r=1&_t=ZP-9BsNXZqNVyo"
+  "candidates": {},
+  "pending": {
+    "b99fd2": {
+      "token": "VdvAhraf6tMarGis",
+      "campaign": "expedia",
+      "file": "expedia_IShowSpeed_84_1.mp4",
+      "run_id": "49491156694",
+      "title": "Expedia & Speed Surprise This Fan With a Free Trip to Japan #IShowSpeed #Expedia #Shorts",
+      "description": "Expedia & Speed Surprise This Fan With a Free Trip to Japan\n\nIShowSpeed x Expedia travel segment\n\n#IShowSpeed #Expedia #travel #shorts\nSource: https://www.youtube.com/watch?v=Kyv61l2vF6M #Wholesome #FanSurprise",
+      "tags": [
+        "IShowSpeed",
+        "Expedia",
+        "Speed",
+        "travel"
+      ],
+      "language": "en",
+      "hook": "Expedia Sends Fan to Japan FREE",
+      "style": {
+        "hook_text": "upper",
+        "subtitle_case": "upper",
+        "subtitle_size": "large",
+        "words_per_caption": 4,
+        "framing": "big_center"
       },
-      "token": "1YTw4j0NAm7R7E0c",
-      "created": "2026-12-04"
+      "length_s": 20,
+      "created": "2026-12-15"
     }
   },
-  "pending": {},
   "last_used": {
     "tjr": "2026-11-24",
     "clipup": "2026-11-26",
-    "expedia": "2026-12-13",
+    "expedia": "2026-12-15",
     "tjr100": "2026-12-14"
   },
   "retired": [
     "tjr",
-    "clipup"
+    "clipup",
+    "tokyo_girl"
   ],
   "used_windows": {
     "expedia:youtube": [
       [
         252,
         272
+      ],
+      [
+        84,
+        104
       ]
     ]
   }
