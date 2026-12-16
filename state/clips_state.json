@@ -13,7 +13,8 @@
     "2f0b8f92-a48a-41a5-86e5-29d017acce71",
     "eac4f291-131c-4fb6-b199-4256662fc52f",
     "6913345e-f969-4ba3-9505-e11b7869f120",
-    "yt:uz3s7SyDoyQ"
+    "yt:uz3s7SyDoyQ",
+    "yt:V2rjTf5LBnY"
   ],
   "tokyo_girl_history": [
     "PAUSE the trailer at 1:19... / Theory: that sign spells VICE CITY 2 / Rockstar hides everything in plain sight",
@@ -36,7 +37,8 @@
     "What Jason planned for launch night: / What actually happened: / Me too Jason. Me too.",
     "What Jason planned: a quiet beach day / What Lucia planned: one small armed robbery / They both showed up. It went fine.",
     "I waited 13 years to drive into a sunset like this / I waited 13 years to drive into a sunset like this / I waited 13 years to drive into a sunset like this",
-    "Rumor: Mount Kalaga is barely in any trailer / Rumor: Mount Kalaga is barely in any trailer / Rumor: Mount Kalaga is barely in any trailer"
+    "Rumor: Mount Kalaga is barely in any trailer / Rumor: Mount Kalaga is barely in any trailer / Rumor: Mount Kalaga is barely in any trailer",
+    "Jason planned a whole launch-night routine / Jason planned a whole launch-night routine / Jason planned a whole launch-night routine"
   ],
   "posted": [
     {
@@ -545,6 +547,24 @@
         "framing": "big_center"
       },
       "length_s": 20
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-16",
+      "hook": "Jason planned a whole launch-night routine",
+      "title": "He really thought he had self-control.\n#GTA6 #GTA6Memes #JasonDuval #GTA6Hype #GamingMemes #gta6edit #gtavi #rockstargam",
+      "style": {
+        "hook_text": "sentence",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Clip: Jason Duval Video Clip",
+        "Photos: Jason and Lucia",
+        "Launch Trailer"
+      ]
     }
   ],
   "scout_seen": {
@@ -656,20 +676,49 @@
     "3df0428b-15bc-4044-98b7-5aabae483d74": "2026-12-14",
     "d95a817d-c922-4d7f-a533-26f5ffb7c3ec": "2026-12-15",
     "887f0602-3f2e-47c4-b555-e1027018c42c": "2026-12-15",
-    "519ae3d1-8e01-4781-94e9-720838ab48ac": "2026-12-15"
+    "519ae3d1-8e01-4781-94e9-720838ab48ac": "2026-12-15",
+    "c984f91a-b831-4be3-a2f6-fb50def82e1c": "2026-12-16",
+    "44d6e9e6-42b6-4ff3-b646-4e5a1395b601": "2026-12-16",
+    "2ee5b0a2-e10c-4c94-af25-44f3e90941c0": "2026-12-16"
   },
   "candidates": {},
-  "pending": {},
+  "pending": {
+    "27b093": {
+      "token": "okg_gUY0J7uzs3PU",
+      "campaign": "tjr100",
+      "file": "tjr100_V2rjTf5LBn_3136_1.mp4",
+      "run_id": "49721116318",
+      "title": "TJR Turned $1,000 Into $10,000 — \"We Proved Every Single Person Wrong\" #TJR #Shorts",
+      "description": "TJR Turned $1,000 Into $10,000 — \"We Proved Every Single Person Wrong\"\n\nClips of TJR (kick.com/tjr | youtube.com/@TJRTrades)\n\n#TJR #trading #daytrading #stocks #shorts\nSource: https://www.youtube.com/watch?v=V2rjTf5LBnY #tjrtrades #motivation #mindset #money",
+      "tags": [
+        "TJR",
+        "TJR Trades",
+        "trading",
+        "day trading",
+        "stocks"
+      ],
+      "language": "en",
+      "hook": "$1,000 → $10,000. Proved them wrong.",
+      "style": {
+        "hook_text": "sentence",
+        "subtitle_case": "upper",
+        "subtitle_size": "large",
+        "words_per_caption": 3,
+        "framing": "big_center"
+      },
+      "length_s": 36,
+      "created": "2026-12-16"
+    }
+  },
   "last_used": {
     "tjr": "2026-11-24",
     "clipup": "2026-11-26",
     "expedia": "2026-12-15",
-    "tjr100": "2026-12-14"
+    "tjr100": "2026-12-16"
   },
   "retired": [
     "tjr",
-    "clipup",
-    "tokyo_girl"
+    "clipup"
   ],
   "used_windows": {
     "expedia:youtube": [

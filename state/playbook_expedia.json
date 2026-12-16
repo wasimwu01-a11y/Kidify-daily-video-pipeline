@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-13",
-  "summary": "Every top clip (28K–32K views) centres on the exact moment Speed reveals a fan is getting a free trip funded by Expedia, with the dollar amount ($10,000) or destination (Japan) stated explicitly on-screen within the first 2 seconds. A static white-box or bold coloured title card sits at the top of the frame the entire clip, acting as a persistent hook so scroll-stoppers read the payoff before they hear it. Clips run short (10–18 s) and cut directly to the reveal without preamble. Emotional fan reactions—shock, tears, laughter—drive completion and re-watches. The two highest performers both name Expedia in the spoken hook inside the first 3 seconds, satisfying the brand rule while also turbo-charging curiosity.",
+  "updated": "2026-12-16",
+  "summary": "Every clip clearing 25K+ views is built around a single moment: Speed revealing to a fan — live on call — that Expedia is funding a free trip, with the dollar amount ($10,000) or destination (Japan, Hong Kong) locked in the persistent top-of-frame title card before the audio even lands. Clips are short (10–18 s), cut straight to the reveal with zero preamble, and show both Speed's face and the fan's face simultaneously. Emotional fan reactions (shock, tears, laughter) drive re-watches and completion. The two top performers both name Expedia explicitly in the spoken hook within the first 3 seconds, satisfying brand rules while spiking curiosity. Our own Dec-15 post (1,139 views vs. 2 views on Dec-13) confirms the Japan-destination title format is gaining traction — the formula is working; w",
   "moments_to_pick": [
-    "Speed calling a fan live and delivering the Expedia trip-reveal ('I got some good news for you, bro / Expedia's giving you…')",
-    "Fan's audible or visible shock/tears/screaming reaction immediately after hearing the destination or dollar amount",
-    "Speed holding his phone up to camera so both his face and the fan's face are visible during the reveal",
-    "Speed announcing the specific destination out loud (e.g. Japan, Hong Kong) with high energy",
-    "The build-up question ('If you could go anywhere in the world, where would you go?') leading straight into the reveal",
-    "Speed hyping the gift to chat ('Alright chat, let's surprise some people') right before the call—works as a cold open"
+    "Speed delivering the live Expedia reveal to a fan on a phone call: 'I got some good news for you, bro — Expedia is giving you $10,000 to travel the world'",
+    "The exact second the fan hears the destination or dollar amount — peak shock face, audible gasp, laughter, or silence",
+    "Speed holding the phone up to camera so both his face AND the fan's face fill the frame during the reveal",
+    "Speed stating the destination out loud with high energy (e.g. 'You're going to Japan, bro!')",
+    "The build-up question before the reveal ('If you could go anywhere in the world, where would you go?') used as the cold open, cutting immediately to the answer",
+    "Speed hyping chat right before dialing: 'Alright chat, let's surprise some people' — strong cold open that creates anticipation"
   ],
   "hook_examples": [
-    "Expedia just sent this fan to Japan for FREE 🤯",
-    "Speed hit a fan with the best news of his life — Expedia paid for ALL of it 🥹",
-    "He said he'd never leave his city… then Expedia and Speed called 😭✈️",
-    "Speed asked where he'd go — now Expedia's actually sending him there 🔥",
-    "This fan had NO idea Expedia was about to change everything 👀"
+    "Expedia just paid for this fan's dream trip 🤯",
+    "Speed called him out of nowhere — Expedia covered everything ✈️🥹",
+    "He said Japan. Expedia and Speed actually made it happen 😭",
+    "This fan had no clue Expedia was about to change his life 👀",
+    "Speed asked where he'd go — Expedia said 'bet' 🔥"
   ],
-  "title_formula": "[Emotional outcome in 6-8 words] + destination or dollar amount + 1-2 emojis. Lead with the fan angle, not Speed's name. Example pattern: 'Expedia Sent This Fan to [Destination] for Free 🤯' or 'Speed & Expedia Give Fan a $10,000 Trip to [Destination] 🥹'. Always include 'Expedia' and the confirmed de",
-  "caption_formula": "One punchy sentence stating what happens (name the destination if confirmed) + 1-2 heart/shocked emojis. Then a second sentence teasing the fan's reaction ('Watch his face when he finds out 👀'). Close with hashtags on a new line. Do NOT copy the title word-for-word. Example: 'Expedia and Speed just ",
+  "title_formula": "Lead with the fan outcome, not Speed's name. State Expedia + confirmed destination or $10,000 within the first 5 words. Formula: 'Expedia & Speed Surprise This Fan With a Trip to [Confirmed Destination] 🥹' or '[Confirmed Destination] for FREE — Expedia & Speed Just Changed This Fan's Life 🤯'. Always",
+  "caption_formula": "Sentence 1: State the core event with destination or dollar amount named, e.g. 'Speed and Expedia just sent a fan to Japan — completely free 🥹'. Sentence 2: Tease the emotional reaction without spoiling it, e.g. 'His face when he finds out is everything 😭'. New line: hashtags only. Do not copy the t",
   "hashtags": [
     "#IShowSpeed",
     "#Expedia",
@@ -38,13 +38,13 @@
     "framing": "big_center"
   },
   "avoid": [
-    "Opening on empty chair / no face visible — kills first-frame retention",
-    "Clips longer than 25 seconds — top performers are all under 18 s; longer clips drop off sharply",
-    "Vague titles like 'Speed does something crazy' — always name Expedia and the destination explicitly",
-    "Guessing or inventing a destination — only name it if Speed says it clearly in the transcript",
-    "Negative or bait-y framing ('Speed DESTROYS fan…') — campaign rules and brand safety prohibit it",
-    "Starting the clip after the reveal — the reaction alone without setup underperforms vs. setup+reveal"
+    "Opening on an empty chair, a phone screen, or any frame where Speed's face is not visible — first-frame retention collapses instantly",
+    "Clips longer than 20 seconds — every clip above 25K views is 10–18 s; rank 4's 25.5 s clip scores lowest in the top tier",
+    "Vague or curiosity-gap titles that omit Expedia or the destination ('Speed does something crazy for a fan') — campaign rules require both",
+    "Guessing or paraphrasing a destination — only name it if Speed says it clearly and unambiguously in the transcript",
+    "Starting after the reveal and showing only the fan reaction without setup — the setup+reveal structure outperforms reaction-only cuts every time",
+    "Negative, bait-y, or misleading framing of any kind — brand safety rules are non-negotiable"
   ],
-  "experiment": "Try opening the clip with a 1-second freeze-frame of the fan's peak reaction face (the most emotional frame), then cutting back to the beginning of the reveal — this 'flash-forward' hook shows the payoff instantly and may lift 3-second retention, since all current top clips open on Speed talking rat",
-  "our_results_note": "not enough data yet"
+  "experiment": "This cycle, try a 1-second freeze-frame of the fan's peak emotional reaction face as the absolute first frame (a flash-forward), then immediately cut back to the start of the reveal sequence. Add a sound-cue beat drop or zoom-in snap on that freeze frame. All current top clips open on Speed talking ",
+  "our_results_note": "Dec-13 post (2 views) vs Dec-15 post (1,139 views, 15 likes) confirms the Japan-destination explicit title format works significantly better than a generic hook. The Dec-15 clip uses the same style settings (upper hook text, upper subtitles, large size, 4 words per caption, big_center framing) that "
 }

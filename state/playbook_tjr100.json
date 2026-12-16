@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-13",
-  "summary": "Top TJR clips (1M–2.3M views this cycle) run on two engines: ironic contrast delivered in the first 2 seconds (peer world vs TJR reality), and open-loop curiosity that the viewer cannot resolve without watching to the end. The #1 clip (2.3M) opens mid-thought on a provocative claim; the #2 and #6 clips (2.3M / 974K) use a single bold challenge-question on screen from frame one, never spoken aloud. The Satoshi clips (#3 and #5, 2.2M / 1M) prove that a dangled promise — 'I am going to release...' — drives massive retention even at 15–20 seconds, which is the new ceiling. Trending Shorts this week confirm that aspirational-contrast formats (goal vs reality, 10–12 seconds, blur-fill background) are still minting 1–1.8M views on their own. Clips over 25 seconds and those without a concrete hook",
+  "updated": "2026-12-16",
+  "summary": "Top TJR clips this cycle (1M–2.7M views) run on three proven engines: (1) a bold challenge-question stamped on screen in the first frame before TJR speaks — 'Name ONE thing X can't buy' — which the #1 (2.7M) and #6 (1M) clips both use as a pure visual hook with no spoken intro; (2) an ironic contrast between a peer's ordinary milestone and TJR's extreme-wealth reality, delivered in under 12 seconds with a single deadpan caption ('Same age btw', 'One day 💸') — this format accounts for three clips above 400K views in trending this week alone; (3) a dangled promise or revelation where TJR commits to something specific on camera and the viewer must watch to see the payoff, as proven by the Satoshi clip at 2.4M. Clips 7–12 seconds dominate the trending board; the single 60-second clip (Car Back",
   "moments_to_pick": [
-    "TJR making a bold, specific claim in the first sentence that the viewer cannot immediately verify — works best when the claim sounds absurd but is delivered with total confidence (e.g. health, money, ",
-    "TJR physically holding, sitting in, or standing next to an expensive asset while stating or implying a specific dollar figure — especially Koenigsegg, exotic cars, or large cash",
-    "TJR delivering a dangled promise or revelation ('I am going to tell you exactly...', 'I swear to God...', 'You need to hear this...') where the payoff lands before 18 seconds",
-    "TJR reacting with genuine shock, hand over mouth, or wide-eyed disbelief at a big number, purchase, or unexpected event — face fills most of the frame",
-    "A contrast moment: TJR's current reality explicitly or implicitly shown against what a peer the same age is doing — works with or without voiceover if the visual tells the story",
-    "TJR saying something quietly self-aware or gently funny about wealth, critics, or the conventional path — short, quotable, zero hostility"
+    "TJR physically with an exotic car, large cash, or ultra-luxury item while stating or implying a specific dollar figure — open with the asset on screen, TJR's reaction fills the second half",
+    "TJR delivering a bold one-liner claim with total deadpan confidence — health, money, success, or society — where the claim sounds absurd but is backed by his demeanor (no hedging, no laughing it off)",
+    "A contrast moment: TJR's reality vs a peer the same age — works best when the peer's milestone (graduation, first car, first job) is shown first and TJR's flex lands as the punchline with a single tex",
+    "TJR making a dangled promise on stream — 'I am going to tell you...', 'I promise you this...', 'You need to hear this right now' — where the actual payoff lands before the 15-second mark",
+    "TJR reacting with genuine shock or disbelief (hand over mouth, wide eyes, jaw drop) to a big number, unexpected sighting, or absurd real-world moment — face large in frame, reaction fills the first 2 ",
+    "TJR casually dropping a specific dollar figure or absurd flex mid-conversation as if it is completely normal — the comedy is in the nonchalance, not the number itself"
   ],
   "hook_examples": [
-    "He just said he knows who Satoshi is. 👀",
-    "Wait — he actually promised this on stream.",
-    "Nobody at 23 is doing this. Nobody.",
-    "He found something out and it changed everything.",
-    "TJR just figured out why they don't want you to know this.",
-    "Name ONE thing this can't get you."
+    "Name ONE thing $10M can't sort out.",
+    "He said this like it was nothing.",
+    "Nobody at 23 owns one of these. Nobody.",
+    "What if TJR already knew the whole time?",
+    "He just promised to prove it on stream.",
+    "Same week. Same age. Different planet."
   ],
-  "title_formula": "Lead with TJR doing or saying one specific, concrete thing — a dollar figure, a name, a claim, or a promise. Add a short emotional punchline or unresolved tension in 5 words or fewer. Under 60 characters. Pattern: 'TJR [specific action/quote] [short punchy result or open loop]'. Never fabricate some",
-  "caption_formula": "One line only — either the exact quotable line from the clip in quotes, or a contrast/challenge statement that frames TJR against the conventional world. Under 12 words. One optional emoji. Hard line break, then hashtags on the next line. Never write a paragraph. Example structure: 'He promised to r",
+  "title_formula": "Lead with 'TJR' plus one specific, concrete action or quote — include a dollar figure, a name, or a claim whenever possible. Close with a short unresolved tension or ironic punchline in 4 words or fewer. Under 60 characters total. Pattern: 'TJR [specific action/quote/dollar figure] [short open loop ",
+  "caption_formula": "One line only — either the exact quotable one-liner from the clip in quotes, or a challenge/contrast statement that frames TJR against the conventional world. Under 12 words. One optional emoji at the end of the line. Hard line break, then hashtags. No paragraph, no second sentence. Example structur",
   "hashtags": [
     "#tjr",
     "#tjrtrades",
@@ -39,13 +39,13 @@
     "framing": "big_center"
   },
   "avoid": [
-    "Clips over 20 seconds — the 15s and 20.6s Satoshi clips hit 2.2M and 1M respectively but are the ceiling; anything longer bleeds retention and the trending Shorts topping 1.8M this week are all 12 sec",
-    "Sentence-case subtitles — the #1 (2.3M) and #3 (2.2M) clips both use ALL CAPS word-by-word subtitles; this cycle's data overrides last playbook's sentence-case preference, so switch to upper for subti",
-    "More than 3 words per subtitle card — the top clips flash 2–3 words at a time (FOUND OUT / THAT'S ALREADY BRO / PRODUCES ESTROGEN); this creates urgency and prevents skipping",
-    "Captions longer than one sentence — every top post this cycle is one line or one emoji; paragraphs signal low-effort repost",
-    "Trading jargon (SPY, NQ, ES, calls, puts, CPI) in titles or captions — audience ceiling for jargon clips is confirmed low; keep trading mechanics off the hook entirely",
-    "Titles or hooks that imply TJR said or did something he didn't — the campaign forbids it and the audience will call it out in comments, tanking the clip"
+    "Clips over 15 seconds — the 15s Satoshi clip is the proven ceiling for a dangled-promise format; every contrast and challenge-question clip that topped 1M this cycle is 7–13 seconds; longer clips blee",
+    "Starting a clip with TJR already mid-sentence and no visual text anchor — the top 3 clips all stamp a bold challenge or contrast text on screen before or simultaneously with the first spoken word; cli",
+    "More than 3 words per subtitle card — winning clips flash 2–3 words at a time (FOUND OUT / PRODUCES ESTROGEN / WHAT IF CLAV IS); this creates urgency and prevents the viewer's eye from drifting",
+    "Trading jargon (SPY, NQ, ES, calls, puts, CPI, ticker symbols) in titles or captions — audience ceiling for jargon hooks is confirmed low; keep all trading mechanics off the hook entirely",
+    "Captions longer than one sentence — every top post this cycle is a single line or single emoji; a paragraph signals low-effort repost and suppresses engagement",
+    "Titles or hooks that imply TJR said or did something he did not — campaign rules forbid it and comment sections will flag it immediately, tanking algorithmic distribution"
   ],
-  "experiment": "Try a pure on-screen-text-only hook for the first 1.5 seconds with no audio subtitle visible — just a single bold sentence-case challenge or question stamped centre-frame over the video (e.g. 'Name ONE thing this can't buy') while TJR is visible but not yet speaking. This mirrors the exact format of",
-  "our_results_note": "No posts published under this channel yet — previous playbook results belong to the prior campaign context. Data from this cycle's top clips and trending Shorts has been used exclusively to set direction. Establish a baseline this cycle by publishing two contrast clips (10–12s) and one dangled-promi"
+  "experiment": "On the next contrast clip (peer vs TJR format), try stamping the peer's label as a pure white sentence-case text overlay at the top of frame ('Their goal for 2027:') and TJR's label as ALL CAPS at the bottom ('OUR GOAL:') — mirroring the exact two-tier layout seen in the 1.86M-view 'One day' clip. T",
+  "our_results_note": "Our first published clip ('TJR Shows His Koenigsegg to a Japanese Ferrari Owner') was posted 2026-12-14 and shows 0 views, 0 likes, 0 comments — too early for meaningful data. The clip used big_center framing, sentence hook_text, upper subtitles, large subtitle size, and 3 words per caption, which a"
 }
