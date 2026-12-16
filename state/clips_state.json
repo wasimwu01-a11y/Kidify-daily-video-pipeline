@@ -38,7 +38,8 @@
     "What Jason planned: a quiet beach day / What Lucia planned: one small armed robbery / They both showed up. It went fine.",
     "I waited 13 years to drive into a sunset like this / I waited 13 years to drive into a sunset like this / I waited 13 years to drive into a sunset like this",
     "Rumor: Mount Kalaga is barely in any trailer / Rumor: Mount Kalaga is barely in any trailer / Rumor: Mount Kalaga is barely in any trailer",
-    "Jason planned a whole launch-night routine / Jason planned a whole launch-night routine / Jason planned a whole launch-night routine"
+    "Jason planned a whole launch-night routine / Jason planned a whole launch-night routine / Jason planned a whole launch-night routine",
+    "Lucia just wanted one normal day / Lucia just wanted one normal day / Lucia just wanted one normal day"
   ],
   "posted": [
     {
@@ -565,6 +566,24 @@
         "Photos: Jason and Lucia",
         "Launch Trailer"
       ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-16",
+      "hook": "Lucia just wanted one normal day",
+      "title": "She really meant it this time.\n#GTA6 #JasonAndLucia #GTA6Meme #Lucia #PartnerInCrime #gta6edit #gtavi #rockstargames",
+      "style": {
+        "hook_text": "sentence",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Photos: Jason and Lucia",
+        "Clip: Lucia Caminos Video Clip",
+        "Clip: Jason Duval Video Clip"
+      ]
     }
   ],
   "scout_seen": {
@@ -578,7 +597,7 @@
     "e4a9465f-d415-4e30-bf53-e46014958bc6": "2026-11-19",
     "86842687-ba2b-4638-a024-995dcf3d25a3": "2026-12-04",
     "7e5c4c7a-1d93-49bb-8214-ca3a4ba60c62": "2026-12-04",
-    "7b094e71-4021-4c56-95ad-e1c0c3cd7f1a": "2026-11-19",
+    "7b094e71-4021-4c56-95ad-e1c0c3cd7f1a": "2026-12-16",
     "705f6e21-38af-408c-9e55-c77e4611bf09": "2026-11-19",
     "c49840ae-ca22-4745-8a42-b675847e0355": "2026-11-19",
     "2eaa14fb-6927-4136-897e-b096e0d907d6": "2026-11-19",
@@ -708,12 +727,37 @@
       },
       "length_s": 36,
       "created": "2026-12-16"
+    },
+    "857e56": {
+      "token": "sZ5GkUy-V_lDymCZ",
+      "campaign": "expedia",
+      "file": "expedia_IShowSpeed_154_1.mp4",
+      "run_id": "49890941115",
+      "title": "Expedia & Speed Surprise This Fan With a Free Trip to Japan #IShowSpeed #Expedia #Shorts",
+      "description": "Expedia & Speed Surprise This Fan With a Free Trip to Japan\n\nIShowSpeed x Expedia travel segment\n\n#IShowSpeed #Expedia #travel #shorts\nSource: https://www.youtube.com/watch?v=Kyv61l2vF6M #Wholesome #FanSurprise",
+      "tags": [
+        "IShowSpeed",
+        "Expedia",
+        "Speed",
+        "travel"
+      ],
+      "language": "en",
+      "hook": "Expedia Sends Fan to Japan!",
+      "style": {
+        "hook_text": "upper",
+        "subtitle_case": "upper",
+        "subtitle_size": "large",
+        "words_per_caption": 4,
+        "framing": "big_center"
+      },
+      "length_s": 20,
+      "created": "2026-12-16"
     }
   },
   "last_used": {
     "tjr": "2026-11-24",
     "clipup": "2026-11-26",
-    "expedia": "2026-12-15",
+    "expedia": "2026-12-16",
     "tjr100": "2026-12-16"
   },
   "retired": [
@@ -729,6 +773,10 @@
       [
         84,
         104
+      ],
+      [
+        154,
+        174
       ]
     ]
   }
