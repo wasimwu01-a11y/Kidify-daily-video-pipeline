@@ -14,7 +14,8 @@
     "eac4f291-131c-4fb6-b199-4256662fc52f",
     "6913345e-f969-4ba3-9505-e11b7869f120",
     "yt:uz3s7SyDoyQ",
-    "yt:V2rjTf5LBnY"
+    "yt:V2rjTf5LBnY",
+    "yt:5gB_xiugdMg"
   ],
   "tokyo_girl_history": [
     "PAUSE the trailer at 1:19... / Theory: that sign spells VICE CITY 2 / Rockstar hides everything in plain sight",
@@ -40,7 +41,8 @@
     "Rumor: Mount Kalaga is barely in any trailer / Rumor: Mount Kalaga is barely in any trailer / Rumor: Mount Kalaga is barely in any trailer",
     "Jason planned a whole launch-night routine / Jason planned a whole launch-night routine / Jason planned a whole launch-night routine",
     "Lucia just wanted one normal day / Lucia just wanted one normal day / Lucia just wanted one normal day",
-    "Jason took the long way home on purpose / Jason took the long way home on purpose / Jason took the long way home on purpose"
+    "Jason took the long way home on purpose / Jason took the long way home on purpose / Jason took the long way home on purpose",
+    "Rumor: Trailer 2 never once pans north / Rumor: Trailer 2 never once pans north / Rumor: Trailer 2 never once pans north"
   ],
   "posted": [
     {
@@ -603,6 +605,24 @@
         "Photos: Vice City",
         "An Extended Look (gameplay)"
       ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-18",
+      "hook": "Rumor: Trailer 2 never once pans north",
+      "title": "Rockstar really said you don't need to see all of it.\n\nHashtags: #GTA6 #GTA6Map #GTA6Theory #GTA6Trailer #Rockstar #gta6",
+      "style": {
+        "hook_text": "sentence",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Trailer 2",
+        "Photos: Grassrivers",
+        "Photos: Mount Kalaga National Park"
+      ]
     }
   ],
   "scout_seen": {
@@ -680,10 +700,10 @@
     "44ebdcd6-04d3-4f66-8026-5b31b390fd6b": "2026-12-17",
     "1cc66d1c-d7bb-4cd6-addb-68093cb50908": "2026-12-02",
     "1b047abd-7b04-42ba-abe0-fffbe3d5e156": "2026-12-02",
-    "cd7530ed-5e39-4d58-b418-75a8206ba4ae": "2026-12-03",
+    "cd7530ed-5e39-4d58-b418-75a8206ba4ae": "2026-12-18",
     "7821f424-598e-434c-9f65-ea753a3dd4eb": "2026-12-03",
     "a616b884-3d98-45ba-9170-bb3010f32250": "2026-12-03",
-    "570a4648-547f-4677-9991-c7a2a4084692": "2026-12-03",
+    "570a4648-547f-4677-9991-c7a2a4084692": "2026-12-18",
     "7bdb9bf1-9f74-4a55-a055-6bece03eadf5": "2026-12-04",
     "bd77fe6f-c132-42c8-bbf3-a6a1cda7e202": "2026-12-04",
     "a2730f07-3202-4e24-8b92-9d7a34e29383": "2026-12-04",
@@ -798,13 +818,39 @@
       },
       "length_s": 20,
       "created": "2026-12-17"
+    },
+    "f2ea77": {
+      "token": "MIb85znQ-KTrgult",
+      "campaign": "tjr100",
+      "file": "tjr100_5gB_xiugdM_216_1.mp4",
+      "run_id": "50337332880",
+      "title": "TJR Calls a Stranger and Gives Him a Free Car — His Reaction Is Everything #TJR #Shorts",
+      "description": "TJR Calls a Stranger and Gives Him a Free Car — His Reaction Is Everything\n\nClips of TJR (kick.com/tjr | youtube.com/@TJRTrades)\n\n#TJR #trading #daytrading #stocks #shorts\nSource: https://www.youtube.com/watch?v=5gB_xiugdMg #tjrtrades #motivation #mindset #money",
+      "tags": [
+        "TJR",
+        "TJR Trades",
+        "trading",
+        "day trading",
+        "stocks"
+      ],
+      "language": "en",
+      "hook": "He had NO idea what was coming",
+      "style": {
+        "hook_text": "sentence",
+        "subtitle_case": "upper",
+        "subtitle_size": "large",
+        "words_per_caption": 3,
+        "framing": "big_center"
+      },
+      "length_s": 20,
+      "created": "2026-12-18"
     }
   },
   "last_used": {
     "tjr": "2026-11-24",
     "clipup": "2026-11-26",
     "expedia": "2026-12-17",
-    "tjr100": "2026-12-16"
+    "tjr100": "2026-12-18"
   },
   "retired": [
     "tjr",
