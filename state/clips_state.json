@@ -623,6 +623,21 @@
         "Photos: Grassrivers",
         "Photos: Mount Kalaga National Park"
       ]
+    },
+    {
+      "campaign": "tjr100",
+      "video_id": "Rtw2BnhIOLc",
+      "date": "2026-12-19",
+      "hook": "He had NO idea what was coming",
+      "title": "TJR Calls a Stranger and Gives Him a Free Car — His Reaction Is Everything #TJR #Shorts",
+      "style": {
+        "hook_text": "sentence",
+        "subtitle_case": "upper",
+        "subtitle_size": "large",
+        "words_per_caption": 3,
+        "framing": "big_center"
+      },
+      "length_s": 20
     }
   ],
   "scout_seen": {
@@ -818,32 +833,6 @@
       },
       "length_s": 20,
       "created": "2026-12-17"
-    },
-    "f2ea77": {
-      "token": "MIb85znQ-KTrgult",
-      "campaign": "tjr100",
-      "file": "tjr100_5gB_xiugdM_216_1.mp4",
-      "run_id": "50337332880",
-      "title": "TJR Calls a Stranger and Gives Him a Free Car — His Reaction Is Everything #TJR #Shorts",
-      "description": "TJR Calls a Stranger and Gives Him a Free Car — His Reaction Is Everything\n\nClips of TJR (kick.com/tjr | youtube.com/@TJRTrades)\n\n#TJR #trading #daytrading #stocks #shorts\nSource: https://www.youtube.com/watch?v=5gB_xiugdMg #tjrtrades #motivation #mindset #money",
-      "tags": [
-        "TJR",
-        "TJR Trades",
-        "trading",
-        "day trading",
-        "stocks"
-      ],
-      "language": "en",
-      "hook": "He had NO idea what was coming",
-      "style": {
-        "hook_text": "sentence",
-        "subtitle_case": "upper",
-        "subtitle_size": "large",
-        "words_per_caption": 3,
-        "framing": "big_center"
-      },
-      "length_s": 20,
-      "created": "2026-12-18"
     }
   },
   "last_used": {
