@@ -42,7 +42,8 @@
     "Jason planned a whole launch-night routine / Jason planned a whole launch-night routine / Jason planned a whole launch-night routine",
     "Lucia just wanted one normal day / Lucia just wanted one normal day / Lucia just wanted one normal day",
     "Jason took the long way home on purpose / Jason took the long way home on purpose / Jason took the long way home on purpose",
-    "Rumor: Trailer 2 never once pans north / Rumor: Trailer 2 never once pans north / Rumor: Trailer 2 never once pans north"
+    "Rumor: Trailer 2 never once pans north / Rumor: Trailer 2 never once pans north / Rumor: Trailer 2 never once pans north",
+    "Jason called in sick the day GTA 6 drops / Jason called in sick the day GTA 6 drops / Jason called in sick the day GTA 6 drops"
   ],
   "posted": [
     {
@@ -638,16 +639,34 @@
         "framing": "big_center"
       },
       "length_s": 20
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-20",
+      "hook": "Jason called in sick the day GTA 6 drops",
+      "title": "His boss already knows why.\n#GTA6 #GTA6Memes #JasonDuval #GTA6Hype #GamingMemes #gta6edit #gtavi #rockstargames",
+      "style": {
+        "hook_text": "sentence",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Clip: Jason Duval Video Clip",
+        "Photos: Jason and Lucia",
+        "Clip: Official Cover Art Landscape"
+      ]
     }
   ],
   "scout_seen": {
     "65724060-69de-4dc7-a523-4843b7358871": "2026-11-19",
     "b8cf722b-8dd2-444b-b3cc-b1a7d23104ba": "2026-11-19",
     "b5ff48d7-ec63-443a-b767-3a430a6f71f4": "2026-11-19",
-    "188c3e39-7850-4896-94df-e7a5be0cfec3": "2026-12-04",
+    "188c3e39-7850-4896-94df-e7a5be0cfec3": "2026-12-20",
     "373e9c40-dfc5-4a6d-bab8-6c2f96dda100": "2026-11-19",
     "200ea21b-be80-4db8-b552-8e32b148604e": "2026-11-19",
-    "c0c37381-e244-4643-98bd-edbff4bc1465": "2026-12-04",
+    "c0c37381-e244-4643-98bd-edbff4bc1465": "2026-12-20",
     "e4a9465f-d415-4e30-bf53-e46014958bc6": "2026-11-19",
     "86842687-ba2b-4638-a024-995dcf3d25a3": "2026-12-04",
     "7e5c4c7a-1d93-49bb-8214-ca3a4ba60c62": "2026-12-04",
@@ -674,10 +693,10 @@
     "c7a8e7c2-6989-4361-914f-f9571578a9b9": "2026-11-20",
     "2badbd14-942f-4098-b310-a76fa99813d6": "2026-11-20",
     "3d9ef19f-1256-47ca-b630-e33e2c923969": "2026-12-13",
-    "acfaab94-d1ca-4ed0-9834-7d69b5a4cb4b": "2026-11-20",
+    "acfaab94-d1ca-4ed0-9834-7d69b5a4cb4b": "2026-12-20",
     "c8248144-389f-411c-9940-5abbb0a5f2ce": "2026-11-20",
     "e9a910b6-2d87-41af-9438-6b568f3436c3": "2026-11-20",
-    "079cf4a5-9629-4a7a-b4e8-ca33d5b40258": "2026-11-21",
+    "079cf4a5-9629-4a7a-b4e8-ca33d5b40258": "2026-12-20",
     "76893dce-b122-4a37-8042-c8d7229d086d": "2026-11-22",
     "5a0781f5-2721-43cb-bc76-72882dd9b0e9": "2026-11-22",
     "485fd01a-6710-4cce-a0e7-723de8990827": "2026-12-13",
@@ -754,9 +773,44 @@
     "44d6e9e6-42b6-4ff3-b646-4e5a1395b601": "2026-12-16",
     "2ee5b0a2-e10c-4c94-af25-44f3e90941c0": "2026-12-16",
     "491167cf-de51-4f1a-aa8a-e2d5dd1b3dad": "2026-12-17",
-    "d19077f3-1249-4292-8cd8-efd0a01542bd": "2026-12-17"
+    "d19077f3-1249-4292-8cd8-efd0a01542bd": "2026-12-17",
+    "2f60ac08-22f0-4143-ac1d-6c63083eb2d0": "2026-12-20",
+    "5f71b91c-d8fc-4044-b24e-f0278310731b": "2026-12-20",
+    "3f3e1a99-d5e0-4252-8605-719ef9f1ac6f": "2026-12-20",
+    "58c0235c-b238-4117-9ead-6b1a7b6bb6d8": "2026-12-20"
   },
-  "candidates": {},
+  "candidates": {
+    "e0a599": {
+      "slug": "brenduh_kick_clips",
+      "config": {
+        "name": "Brenduh Kick Clips",
+        "enabled": true,
+        "kick_channel": "brenduh",
+        "language": "en",
+        "needs_approval": false,
+        "rules": "Clip viral or funny moments from Brenduh's Kick stream (kick.com/brenduh). Clips must be 20–55 seconds, vertical 9:16. Lead with the most engaging/reaction-worthy moment — don't bury the hook. Add clean subtitles throughout. Do NOT include gambling, adult, or sexually suggestive content. Do not clip low-energy dead-air segments. Keep Brenduh clearly visible/audible as the star of every clip. No music that could cause copyright strikes. Credit Brenduh's Kick channel in the description.",
+        "title_suffix": " #Brenduh #KickStreaming #Shorts",
+        "description": "Clip from Brenduh's Kick stream: https://kick.com/brenduh\n\n#Brenduh #KickStreaming #Shorts",
+        "tags": [
+          "Brenduh",
+          "KickStreaming",
+          "Shorts"
+        ],
+        "content_rewards_id": "58c0235c-b238-4117-9ead-6b1a7b6bb6d8",
+        "platforms": [
+          "instagram",
+          "tiktok",
+          "x",
+          "youtube"
+        ],
+        "rate": 0.5,
+        "youtube_query": "Brenduh Kick Clips",
+        "notes": "Clip viral stream moments for Вrenduh and Get paid."
+      },
+      "token": "T7QXrhKTB3pm0BKl",
+      "created": "2026-12-20"
+    }
+  },
   "pending": {
     "27b093": {
       "token": "okg_gUY0J7uzs3PU",
@@ -843,7 +897,8 @@
   },
   "retired": [
     "tjr",
-    "clipup"
+    "clipup",
+    "tjr100"
   ],
   "used_windows": {
     "expedia:youtube": [
