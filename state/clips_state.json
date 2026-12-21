@@ -43,7 +43,8 @@
     "Lucia just wanted one normal day / Lucia just wanted one normal day / Lucia just wanted one normal day",
     "Jason took the long way home on purpose / Jason took the long way home on purpose / Jason took the long way home on purpose",
     "Rumor: Trailer 2 never once pans north / Rumor: Trailer 2 never once pans north / Rumor: Trailer 2 never once pans north",
-    "Jason called in sick the day GTA 6 drops / Jason called in sick the day GTA 6 drops / Jason called in sick the day GTA 6 drops"
+    "Jason called in sick the day GTA 6 drops / Jason called in sick the day GTA 6 drops / Jason called in sick the day GTA 6 drops",
+    "Lucia told Jason one thing. One thing. / Lucia told Jason one thing. One thing. / Lucia told Jason one thing. One thing."
   ],
   "posted": [
     {
@@ -657,6 +658,24 @@
         "Photos: Jason and Lucia",
         "Clip: Official Cover Art Landscape"
       ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-21",
+      "hook": "Lucia told Jason one thing. One thing.",
+      "title": "He heard her. He just disagreed. \n#GTA6 #Jason #Lucia #GTA6Meme #PartnersInCrime #gta6edit #gtavi #rockstargames",
+      "style": {
+        "hook_text": "sentence",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Clip: Lucia Caminos Video Clip",
+        "Photos: Jason and Lucia",
+        "Clip: Jason Duval Video Clip"
+      ]
     }
   ],
   "scout_seen": {
@@ -777,7 +796,10 @@
     "2f60ac08-22f0-4143-ac1d-6c63083eb2d0": "2026-12-20",
     "5f71b91c-d8fc-4044-b24e-f0278310731b": "2026-12-20",
     "3f3e1a99-d5e0-4252-8605-719ef9f1ac6f": "2026-12-20",
-    "58c0235c-b238-4117-9ead-6b1a7b6bb6d8": "2026-12-20"
+    "58c0235c-b238-4117-9ead-6b1a7b6bb6d8": "2026-12-20",
+    "20d56579-a0c2-46dd-96d3-3f68df810602": "2026-12-21",
+    "cf35a4d1-bc1b-4806-9ea3-4562328254a4": "2026-12-21",
+    "4e8f7d3a-4582-4323-a4e9-56b8a5403ab5": "2026-12-21"
   },
   "candidates": {
     "e0a599": {
