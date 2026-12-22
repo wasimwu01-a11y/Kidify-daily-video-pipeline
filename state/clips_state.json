@@ -44,7 +44,8 @@
     "Jason took the long way home on purpose / Jason took the long way home on purpose / Jason took the long way home on purpose",
     "Rumor: Trailer 2 never once pans north / Rumor: Trailer 2 never once pans north / Rumor: Trailer 2 never once pans north",
     "Jason called in sick the day GTA 6 drops / Jason called in sick the day GTA 6 drops / Jason called in sick the day GTA 6 drops",
-    "Lucia told Jason one thing. One thing. / Lucia told Jason one thing. One thing. / Lucia told Jason one thing. One thing."
+    "Lucia told Jason one thing. One thing. / Lucia told Jason one thing. One thing. / Lucia told Jason one thing. One thing.",
+    "Jason took the scenic route and never came back / Jason took the scenic route and never came back / Jason took the scenic route and never came back"
   ],
   "posted": [
     {
@@ -676,6 +677,24 @@
         "Photos: Jason and Lucia",
         "Clip: Jason Duval Video Clip"
       ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-22",
+      "hook": "Jason took the scenic route and never came back",
+      "title": "He just needed five minutes. It's been 13 years.\n#GTA6 #GTA6Jason #ViceCity #GTA6Trailer #GTA6Hype #gta6edit #gtavi #roc",
+      "style": {
+        "hook_text": "sentence",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Trailer 2",
+        "Photos: Vice City",
+        "An Extended Look (gameplay)"
+      ]
     }
   ],
   "scout_seen": {
@@ -799,7 +818,12 @@
     "58c0235c-b238-4117-9ead-6b1a7b6bb6d8": "2026-12-20",
     "20d56579-a0c2-46dd-96d3-3f68df810602": "2026-12-21",
     "cf35a4d1-bc1b-4806-9ea3-4562328254a4": "2026-12-21",
-    "4e8f7d3a-4582-4323-a4e9-56b8a5403ab5": "2026-12-21"
+    "4e8f7d3a-4582-4323-a4e9-56b8a5403ab5": "2026-12-21",
+    "48d6c182-203f-42b6-9470-cc1a5bfbfba7": "2026-12-22",
+    "0920f245-8601-407a-8531-c1ecd26233de": "2026-12-22",
+    "8b5b59b6-2171-4353-a148-f8b52c4b0dba": "2026-12-22",
+    "3e947a48-1ff4-42b3-a7e6-33539fa36c9b": "2026-12-22",
+    "c49962d2-7db7-4876-942e-3b6379224c2a": "2026-12-22"
   },
   "candidates": {
     "e0a599": {
@@ -909,12 +933,37 @@
       },
       "length_s": 20,
       "created": "2026-12-17"
+    },
+    "880172": {
+      "token": "0LyWd2XoMGU90Te_",
+      "campaign": "expedia",
+      "file": "expedia_IShowSpeed_38_1.mp4",
+      "run_id": "51125078645",
+      "title": "Expedia & Speed Surprise a Fan With a Free Trip to Japan #IShowSpeed #Expedia #Shorts",
+      "description": "Expedia & Speed Surprise a Fan With a Free Trip to Japan\n\nIShowSpeed x Expedia travel segment\n\n#IShowSpeed #Expedia #travel #shorts\nSource: https://www.youtube.com/watch?v=Kyv61l2vF6M #Wholesome #FanSurprise",
+      "tags": [
+        "IShowSpeed",
+        "Expedia",
+        "Speed",
+        "travel"
+      ],
+      "language": "en",
+      "hook": "Expedia x Speed: Japan Trip Reveal",
+      "style": {
+        "hook_text": "upper",
+        "subtitle_case": "upper",
+        "subtitle_size": "large",
+        "words_per_caption": 4,
+        "framing": "big_center"
+      },
+      "length_s": 20,
+      "created": "2026-12-22"
     }
   },
   "last_used": {
     "tjr": "2026-11-24",
     "clipup": "2026-11-26",
-    "expedia": "2026-12-17",
+    "expedia": "2026-12-22",
     "tjr100": "2026-12-18"
   },
   "retired": [
@@ -939,6 +988,10 @@
       [
         300,
         320
+      ],
+      [
+        38,
+        58
       ]
     ]
   }
