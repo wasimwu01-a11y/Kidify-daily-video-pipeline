@@ -46,7 +46,8 @@
     "Jason called in sick the day GTA 6 drops / Jason called in sick the day GTA 6 drops / Jason called in sick the day GTA 6 drops",
     "Lucia told Jason one thing. One thing. / Lucia told Jason one thing. One thing. / Lucia told Jason one thing. One thing.",
     "Jason took the scenic route and never came back / Jason took the scenic route and never came back / Jason took the scenic route and never came back",
-    "Nobody told me Lucia had a backup plan / Nobody told me Lucia had a backup plan / Nobody told me Lucia had a backup plan"
+    "Nobody told me Lucia had a backup plan / Nobody told me Lucia had a backup plan / Nobody told me Lucia had a backup plan",
+    "I already called in sick for GTA 6 launch day / I already called in sick for GTA 6 launch day / I already called in sick for GTA 6 launch day"
   ],
   "posted": [
     {
@@ -714,6 +715,24 @@
         "Photos: Jason and Lucia",
         "Trailer 2"
       ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-24",
+      "hook": "I already called in sick for GTA 6 launch day",
+      "title": "Boss does not need to know why. \n\n#GTA6 #GTA6Hype #GTA6Launch #GrandTheftAuto #Rockstar #gta6edit #gtavi #rockstargames",
+      "style": {
+        "hook_text": "sentence",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Clip: Jason Duval Video Clip",
+        "Photos: Vice City",
+        "Launch Trailer"
+      ]
     }
   ],
   "scout_seen": {
@@ -878,31 +897,6 @@
     }
   },
   "pending": {
-    "5f3a43": {
-      "token": "RQjIHyfbXqurlJmK",
-      "campaign": "expedia",
-      "file": "expedia_IShowSpeed_300_1.mp4",
-      "run_id": "50104612812",
-      "title": "Expedia & Speed Just Gave This Fan $10,000 to Travel the World #IShowSpeed #Expedia #Shorts",
-      "description": "Expedia & Speed Just Gave This Fan $10,000 to Travel the World\n\nIShowSpeed x Expedia travel segment\n\n#IShowSpeed #Expedia #travel #shorts\nSource: https://www.youtube.com/watch?v=Kyv61l2vF6M #Wholesome #FanSurprise",
-      "tags": [
-        "IShowSpeed",
-        "Expedia",
-        "Speed",
-        "travel"
-      ],
-      "language": "en",
-      "hook": "Expedia Gives Fan $10K to Travel",
-      "style": {
-        "hook_text": "upper",
-        "subtitle_case": "upper",
-        "subtitle_size": "large",
-        "words_per_caption": 4,
-        "framing": "big_center"
-      },
-      "length_s": 20,
-      "created": "2026-12-17"
-    },
     "880172": {
       "token": "0LyWd2XoMGU90Te_",
       "campaign": "expedia",
