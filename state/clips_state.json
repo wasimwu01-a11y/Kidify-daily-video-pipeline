@@ -48,7 +48,8 @@
     "Jason took the scenic route and never came back / Jason took the scenic route and never came back / Jason took the scenic route and never came back",
     "Nobody told me Lucia had a backup plan / Nobody told me Lucia had a backup plan / Nobody told me Lucia had a backup plan",
     "I already called in sick for GTA 6 launch day / I already called in sick for GTA 6 launch day / I already called in sick for GTA 6 launch day",
-    "Lucia told Jason not to make it weird / Lucia told Jason not to make it weird / Lucia told Jason not to make it weird"
+    "Lucia told Jason not to make it weird / Lucia told Jason not to make it weird / Lucia told Jason not to make it weird",
+    "GTA 6 did something to me I cannot explain / GTA 6 did something to me I cannot explain / GTA 6 did something to me I cannot explain"
   ],
   "posted": [
     {
@@ -752,6 +753,24 @@
         "Photos: Jason and Lucia",
         "Clip: Jason Duval Video Clip"
       ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-26",
+      "hook": "GTA 6 did something to me I cannot explain",
+      "title": "Some roads were built to ruin you.\n Tokyo Girl — Passive\n#GTA6 #ViceCity #GTA6Countdown #Rockstar #GTA6Hype #gta6edit #g",
+      "style": {
+        "hook_text": "sentence",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Photos: Vice City",
+        "Trailer 1",
+        "Photos: Leonida Keys"
+      ]
     }
   ],
   "scout_seen": {
@@ -882,7 +901,8 @@
     "3e947a48-1ff4-42b3-a7e6-33539fa36c9b": "2026-12-22",
     "c49962d2-7db7-4876-942e-3b6379224c2a": "2026-12-22",
     "a41d2260-f9c7-4af3-9c69-a6cc9b13ce91": "2026-12-23",
-    "5776f8a8-d3f0-4dc8-81cd-161b5eaf218d": "2026-12-25"
+    "5776f8a8-d3f0-4dc8-81cd-161b5eaf218d": "2026-12-25",
+    "c70a9675-d864-4e24-b7db-dcf3eab8b2b9": "2026-12-26"
   },
   "candidates": {
     "e0a599": {

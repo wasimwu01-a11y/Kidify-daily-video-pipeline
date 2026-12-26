@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-23",
-  "summary": "Every clip clearing 25K+ views is a single live Expedia fan-reveal moment: Speed calls a fan, names Expedia and either the destination or the $10,000 prize out loud within the first 3 seconds, and both Speed's face and the fan's reaction face are visible simultaneously. A persistent title card (white box or colored all-caps text) locks the outcome in the top third of the frame from frame 1 so scroll-stoppers read the payoff before they hear it. Clips run 10–18 seconds; the one outlier at 25.5 s scores lowest in the top tier. Emotional fan reactions — audible gasps, laughter, near-tears — drive re-watches and completions. Our own Dec-15 post (1,266 views) versus Dec-13 (2 views) confirms that naming the confirmed destination explicitly in the title is the single largest performance lever we",
+  "updated": "2026-12-26",
+  "summary": "Every clip clearing 25K+ views captures a single live Expedia fan-reveal moment: Speed names Expedia and either the confirmed destination or the $10,000 prize within the first 2 seconds, both Speed's face and the fan's reaction are visible simultaneously on screen, and a persistent all-caps or white-box title card locks the outcome in the top third from frame 1 so a scroll-stopper reads the payoff before they hear it. Clips run 10–18 seconds — the one outlier at 25.5 s scores lowest in the top tier despite identical content. Emotional fan reactions (audible gasps, near-tears, laughter) drive re-watches and completions. The top clip (31,947 views) pairs a white-box sentence-case hook card with punchy single-word UPPER captions and a split-frame showing both faces; clip 2 (30,059 views) uses",
   "moments_to_pick": [
-    "Speed delivering the live Expedia reveal on a phone call — clip starts the instant he says 'Expedia' or names the destination, zero preamble before that word",
-    "The moment the fan hears the destination or dollar amount for the first time — capture the peak emotional face (gasp, disbelief, laughter, tears) visible on the phone screen Speed is holding to camera",
-    "Speed holding the phone up so both his face AND the fan's reaction fill the frame simultaneously during the announcement",
-    "A 2-second setup question cold open ('If you could go anywhere in the world, where would you go?') immediately followed by Speed dropping the Expedia reveal — the question-then-answer arc keeps watch ",
-    "Speed hyping chat just before dialing ('Alright chat, let's go surprise some people') as a cold open — signals something big is imminent and creates anticipation",
-    "Speed shouting the destination with maximum energy and congratulating the fan by name — high-energy audio spike at the reveal beat is a proven retention anchor"
+    "Speed delivering the live Expedia reveal mid-phone call — clip starts the instant he says 'Expedia' or the destination name, zero preamble before that word",
+    "The exact second the fan hears their destination or dollar amount for the first time — capture the peak emotional face (gasp, disbelief, tears, laughter) visible on the phone screen Speed is holding t",
+    "Speed holding the phone up so both his face AND the fan's reaction face fill the frame simultaneously during the announcement — this dual-face composition appears in every top-4 clip",
+    "A cold-open question arc: Speed asks 'If you could go anywhere in the world, where would you go?' followed immediately by the Expedia reveal — the question-then-answer structure maximizes 2-second hoo",
+    "Speed hyping chat just before dialing ('Alright chat, let's go surprise some people') as a cold open — signals something big is imminent and creates forward pull",
+    "Speed shouting the confirmed destination at maximum energy and congratulating the fan by name — the audio spike at the reveal beat is a proven retention anchor; clip must include that peak"
   ],
   "hook_examples": [
-    "Expedia just sent this fan to [Confirmed Destination] for FREE 🤯",
-    "Speed dropped the call — Expedia paid for the whole trip 😭✈️",
-    "He said his dream trip. Expedia and Speed actually did it 🥹",
-    "Watch this fan's face when Expedia gives him $10,000 live 👀",
-    "Speed asked one question — then Expedia changed everything 🔥"
+    "Expedia just flew this fan to Japan for FREE 😭✈️",
+    "Speed called him live — Expedia paid for the whole trip 🤯",
+    "He named his dream destination. Speed and Expedia actually did it 🥹",
+    "This fan had no idea Expedia was about to change his life 👀",
+    "Speed asked where he'd go — then Expedia made it real 🔥"
   ],
-  "title_formula": "Lead with the fan outcome and name Expedia plus the confirmed destination within the first 6 words. Formula A (destination known): 'Expedia & Speed Surprise a Fan With a Free Trip to [Confirmed Destination] 😭'. Formula B (dollar amount focus): 'Expedia Gave This Fan $10,000 Live — Speed's Reaction S",
-  "caption_formula": "Sentence 1: State the core event with Expedia, the destination or dollar amount named — e.g. 'Speed and Expedia surprised a fan live with a free trip to [Confirmed Destination] 🥹'. Sentence 2: Tease the emotional reaction without spoiling it — e.g. 'The moment he finds out will stay with you 😭'. New",
+  "title_formula": "Lead with the fan outcome and name Expedia plus the confirmed destination within the first 6 words. Formula A (destination confirmed): 'Expedia & Speed Surprise a Fan With a Free Trip to [Confirmed Destination] 😭 #IShowSpeed'. Formula B (dollar amount focus, destination also confirmed): 'Expedia Gav",
+  "caption_formula": "Sentence 1: State the core event with Expedia and the confirmed destination or dollar amount named directly — e.g. 'Speed and Expedia surprised a fan live with a free trip to [Confirmed Destination] 🥹'. Sentence 2: Tease the emotional reaction without spoiling it — e.g. 'His face when he finds out w",
   "hashtags": [
     "#IShowSpeed",
     "#Expedia",
@@ -39,12 +39,12 @@
   },
   "avoid": [
     "Opening on any frame where Speed's face is not visible — first-frame retention collapses instantly; never open on a phone screen alone, an empty chair, or a wide room shot",
-    "Clips longer than 18 seconds — every clip above 25K views is 10–18 s; the 25.5 s clip ranks lowest in the tier despite identical content quality",
-    "Titles or hooks that omit Expedia or the confirmed destination — campaign rules require both and our own data shows the explicit-destination format outperforms the vague format by 600× (1,266 views vs",
-    "Guessing or paraphrasing a destination — only state it if Speed says it clearly in the transcript; if uncertain, pick a different moment entirely",
-    "Reaction-only cuts that start after the reveal and skip the setup — the setup-plus-reveal arc is present in every ranked clip above 25K; pure reaction clips do not appear in the top tier",
-    "Negative, bait-y, or misleading framing — brand safety rules are non-negotiable and no top performer in this campaign uses them"
+    "Clips longer than 18 seconds — every clip above 25K views is 10–18 s; the 25.5 s clip ranks lowest in the top tier despite identical content quality",
+    "Titles or hooks that omit Expedia OR omit the confirmed destination — campaign rules require Expedia be named, and our own data shows explicit-destination posts outperform vague posts by 630×",
+    "Guessing or paraphrasing a destination — only state it if Speed says it clearly in the transcript; if uncertain, use the dollar amount instead and pick a different moment entirely",
+    "Pure reaction-only cuts that start after the reveal and skip the setup — the setup-plus-reveal arc is present in every ranked clip above 25K; reaction-only clips do not appear in the top tier",
+    "Clips over 18 seconds — do not pad with chat reactions, pre-roll setup, or post-reveal chatter to hit a longer runtime; trim ruthlessly to the 10–18 s arc"
   ],
-  "experiment": "This cycle, open with a 0.5-second freeze-frame flash-forward of the fan's peak emotional reaction face — before cutting back to the start of the reveal sequence. Add a single audio sting (whoosh or beat hit) on that freeze frame. Every current top clip starts linearly at the setup; no clip in the d",
-  "our_results_note": "Dec-13 post (2 views, 0 likes, hook 'Expedia gave him $10K for Hong Kong') vs Dec-15 post (1,266 views, 17 likes, hook 'Expedia Sends Fan to Japan FREE') is too large a gap to be noise — 630× difference. The Japan post used identical style settings (big_center, upper, large, 4 words per caption), co"
+  "experiment": "This cycle, add a destination flag graphic (a small country-flag emoji or flag icon matching the confirmed destination) as a persistent overlay in the bottom-left corner for the entire clip — separate from the title card. Clips 2 and the Hong Kong trending short both show the Expedia logo as a persi",
+  "our_results_note": "Dec-13 post (2 views, hook 'Expedia gave him $10K for Hong Kong') vs Dec-15 post (1,267 views, 17 likes, hook 'Expedia Sends Fan to Japan FREE') is a 630× gap using identical style settings (big_center, upper, large, 4 words per caption). The only material difference is explicit destination naming ("
 }

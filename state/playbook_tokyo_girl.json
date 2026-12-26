@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-23",
-  "summary": "Both campaign chart-toppers (2.9M and 1.98M) confirm the same mechanic for a third consecutive cycle: one absurdly specific sentence held completely static across all three shots, sentence case, 1–2 emojis, zero narration, zero text change. The sentence must be funny with the screen blacked out — the footage is decoration, not the joke. Trending YouTube data (7M–13M range) now shows three confirmed untapped lanes still zero-represented in our campaign: Jason-and-Lucia couple accusation memes, discovery-experiment reveals, and nostalgia-era pivot edits. The clearest separator between 2M+ and sub-100K is noun precision: 'fake shower method' and 'You sir are a fish' are both hyperspecific objects; 'this game looks insane' earns nothing. The nostalgia experiment from the last playbook has not ",
+  "updated": "2026-12-26",
+  "summary": "Both campaign chart-toppers (2.9M and 1.98M) are now three cycles old and confirm an unchanging mechanic: one absurdly specific sentence held completely static across all three shots, sentence case, 1–2 emojis, zero text change between beats, zero narration. The sentence must be funny with the screen blacked out — footage is decoration, not the punchline. Trending YouTube data this cycle (21M teacher snap, 9.5M Jason merciless, 6.9M funny animations) adds one new confirmed signal: exasperated character-voice accusations framed as caught-you moments are the single highest-velocity lane right now. The clearest separator between 2M+ and sub-100K remains noun precision — 'fake shower method' and 'You sir are a fish' are both hyperspecific objects; vague hype language earns nothing. The nostalg",
   "moments_to_pick": [
-    "Absurd character-voice confession: Jason or Lucia visually caught mid-action doing something specific and slightly embarrassing — static sentence names the exact action with one precise noun, e.g. a L",
-    "Innocent-victim-of-physics reveal: player discovers a gross, dangerous, or absurd NPC interaction or world detail in Vice City and reports it in deadpan first-person — the text names the specific absu",
-    "Jason-and-Lucia couple accusation meme: one character addresses the other with exasperated specificity — text reads exactly like a frustrated text message or caught-you accusation sent between them — ",
-    "Discovery-experiment reveal: frame a weird GTA 6 mechanic, NPC behaviour, or physics glitch as a deadpan test result — text reads like 'I tested what happens if…' or 'Nobody told me [X] would [Y]' — o",
-    "Nostalgia-era pivot: single warm golden-hour Vice City skyline or landmark held across all three shots, text is a 'whole life' or 'years' confession tied to one absurd GTA 6 detail — this lane is earn",
-    "Fake pro-tip joke: text reads exactly like a Rockstar tutorial tooltip or in-game warning but lands as a character complaint or absurd confession — triggers scroll-stop reflex before the joke, high sh"
+    "Caught-you character accusation: Jason or Lucia visually mid-action doing something specific and slightly embarrassing — static sentence names the exact action with one precise noun in exasperated fir",
+    "Absurd physics or NPC confession: player discovers a dangerous, gross, or absurd NPC interaction or world physics detail in Vice City and reports it in deadpan first-person — the text names the specif",
+    "Discovery-experiment reveal: frame a weird GTA 6 mechanic, NPC behaviour, or physics glitch as a deadpan test result — text reads like 'Nobody told me [X] would [Y]' — one precise noun carries the ent",
+    "Fake Rockstar tutorial tooltip joke: text reads exactly like an in-game warning or tutorial instruction but lands as a character complaint or absurd confession — triggers scroll-stop reflex before the",
+    "Nostalgia-era pivot (still unexecuted after three cycles — execute this cycle): single warm golden-hour Vice City skyline or landmark held across all three shots, text is a short confession tied to on",
+    "Jason-merciless moment meme: Jason doing something absurdly decisive or disproportionate — static sentence names the exact specific thing with one noun in Lucia's exasperated voice, e.g. 'Jason chose "
   ],
   "hook_examples": [
-    "Jason already memorised Lucia's escape routes 😭😱",
-    "Nobody warned me the chair in GTA 6 is a weapon 😭💀",
-    "I tested what happens if Lucia gets bored waiting 😭🌴",
-    "The alligator technically had the right of way 😭🐊",
-    "Jason found the one NPC who actually remembers 😭😱",
-    "Lucia knew about the fake door before Jason did 😭😱"
+    "Jason memorised Lucia's hiding spots before the heist 😭😱",
+    "Nobody told me the lawn chair in GTA 6 would do that 😭💀",
+    "Lucia already filed a complaint about Jason's driving 😭😱",
+    "GTA 6 did something to me I cannot explain 😭🌴",
+    "The NPC in Vice City has seen too much 😭😨",
+    "Jason picked the alligator over Lucia's plan 😭🐊"
   ],
   "title_formula": "Lead with the specific absurd detail in plain spoken English — name the character or object, state the exact thing that happened, add 1–2 emojis. Under 55 characters. Never open with 'GTA 6' as the first two words. Pattern: '[Character/object] [did the precise absurd thing] [emoji]'. E.g. 'Lucia alr",
   "caption_formula": "One sentence under 10 words that adds a slight comedic or emotional angle — must NOT repeat the on-screen text word for word. Line break. '🎵 Tokyo Girl — Passive' (required credit every post, campaign rule). Line break. Hashtag block. Total body under 140 characters excluding hashtags. E.g. 'She rea",
@@ -39,13 +39,13 @@
     "framing": "blur_fill"
   },
   "avoid": [
-    "Splitting the punchline across 3 beats — both chart-toppers (2.9M and 1.98M) hold one sentence completely static for the entire duration; any text change mid-clip kills the joke's compounding effect b",
+    "Splitting the punchline across 3 beats — both chart-toppers (2.9M and 1.98M) hold one sentence completely static for the entire duration; any text change mid-clip resets the joke's compounding scroll-",
     "Text that narrates what is visually on screen — the sentence must work as a confession, accusation, or reveal that is funny with the screen blacked out; if it needs the footage to make sense, rewrite ",
-    "Generic hype language with no specific noun — 'this game is insane' earns nothing; 'You sir are a fish' at 1.98M is proof that absurd noun precision beats emotional volume every single time",
+    "Generic hype language with no specific noun — 'this game is insane' earns nothing; 'You sir are a fish' at 1.98M and 'fake shower method' at 2.9M are proof that absurd noun precision beats emotional v",
     "Dark or low-contrast interior shots without ensuring white text readability — white sentence-case text disappears on dark backgrounds; flag any interior shot below comfortable readability before expor",
     "Any mention of Tokyo Girl or Passive in the on-screen text — caption credit only, campaign rule, no exceptions regardless of hook framing or trend pressure",
     "Any voiceover, dialogue, or game audio in the edit — silent, music added in TikTok or Instagram only; campaign rule overrides every trending format that uses spoken word"
   ],
-  "experiment": "Execute the nostalgia-era pivot that has been in the playbook for two cycles but never posted: Beat 1 — wide golden-hour Vice City skyline, static text 'GTA 6 did something to me I cannot explain 😭🌴'; Beat 2 — same text, rooftop or beach angle, warm colour grade; Beat 3 — same text, low aerial or ho",
-  "our_results_note": "No posts from our own channel yet. Peer benchmark remains definitive across two full playbook cycles: single-sentence static confessional with one absurdly precise noun = 2.9M (#1 campaign clip) and 1.98M (#2 campaign clip). Every view differential in the peer data traces back to one variable: noun "
+  "experiment": "Execute the nostalgia-era pivot that has sat in the playbook for three full cycles without being posted: Beat 1 — wide golden-hour Vice City skyline, static text 'GTA 6 did something to me I cannot explain 😭🌴'; Beat 2 — same text, rooftop or beachfront angle, warm colour grade; Beat 3 — same text, l",
+  "our_results_note": "No posts from our own channel yet after three playbook cycles. Peer benchmark remains definitive: single-sentence static confessional with one absurdly precise noun = 2.9M (#1 campaign clip) and 1.98M (#2 campaign clip). New this cycle: YouTube trending data confirms the caught-you character accusat"
 }
